@@ -12,8 +12,8 @@
   {
     "identifier": "frostlit_heights__mountain",
     "title": "The Mountain",
-    "description": "A lone peak rising from the tundra at the Kingdom's northern edge, far taller than any mountain of the range beyond the river. Its upper slopes are locked in ice and its summit is lost in cloud. Storms come down off it without warning, and the wind and cold turn back nearly everyone who tries to climb it.",
-    "summary": "A lone, ice-locked peak rising from the tundra, far taller than any mountain beyond the river.",
+    "description": "A lone mountain rising from the tundra at the Kingdom's northern edge, far taller than any of the range beyond the river, and split near its top into two jagged peaks, one higher than the other. Its upper slopes are broken rock sheathed in ice. Storms come down off it without warning, and the wind and cold turn back nearly everyone who tries to climb it.",
+    "summary": "A lone mountain rising from the tundra, far taller than any beyond the river, crowned by two jagged peaks.",
     "parent": "kingdom__frostlit_heights",
     "children": [
       "frostlit_heights__caliginous_cathedral"
@@ -22,8 +22,8 @@
   {
     "identifier": "frostlit_heights__caliginous_cathedral",
     "title": "The Caliginous Cathedral",
-    "description": "A deep cave high on the Mountain, which the cultists who worship there call the Caliginous Cathedral. Crude effigies of the Iron Crown, built from piled stone, bone and rope, stand among columns of ice, and the floor is scrawled with chalk circles and crusted with black wax. On the far wall they have carved a great ziggurat, which they say will rise here in truth when the Crown finds its king.",
-    "summary": "A cave high on the Mountain where Iron Crown cultists worship among crude effigies, calling it a cathedral.",
+    "description": "A deep cave opening from the saddle between the Mountain's two peaks, which the cultists who worship there call the Caliginous Cathedral. Crude effigies of the Iron Crown, built from piled stone, bone and rope, stand among columns of ice, and the floor is scrawled with chalk circles and crusted with black wax. On the far wall they have carved a great ziggurat, which they say will rise here in truth when the Crown finds its king.",
+    "summary": "A cave in the saddle between the Mountain's peaks, where Iron Crown cultists worship among crude effigies, calling it a cathedral.",
     "parent": "frostlit_heights__mountain",
     "children": []
   }
