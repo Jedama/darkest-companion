@@ -6,7 +6,7 @@
   "history": "Orphaned by a powerful warlord, the sisters were trained in tactics and combat. After a victory celebration, the two sisters set out to kill the other and a massacre occurred, leaving one sister dead. Both claim to be the survivor and the other a parasitic spirit. They now seek the power at the Estate to rid themselves of the other.",
   "disclosure": "Each sister presents herself as the body’s only owner, and the other as a parasite. Most assume split personalities.",
   "summary": "Two sisters bound in one body, a Scholar and a Warrior, each certain the other is a parasite and each seeking the estate's power to be rid of her.",
-  "race": "Human & Spirit",
+  "race": "Human/Spirit",
   "gender": "Female",
   "religion": "None",
   "culture": "Haenaran",
@@ -44,7 +44,7 @@
     "accessories": "The spirit of the sister not in control hovers behind the body, their translucent form only rarely seen by the other heroes."
   },
   "combat": {
-    "role": "Tactician & Swordmaster",
+    "role": "Tactician/Swordmaster",
     "strengths": [
       "Tactical knowledge",
       "Melee combat prowess",
