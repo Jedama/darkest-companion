@@ -44,7 +44,7 @@
     "uncrownedS": {
       "affinity": 3,
       "dynamic": "Watched by birds",
-      "description": "The Gunwitch has noticed she is being trailed by crows and bird-folk in the shadows, but is not aware her coven has sent the Uncrowned order of assassins after her."
+      "description": "The Gunwitch has noticed she is being trailed by crows and bird-folk in the shadows, but is not aware her sisters have sent the Uncrowned order of assassins after her."
     }
   },
   "crusader": {
@@ -93,7 +93,7 @@
     "seraph": {
       "affinity": 3,
       "dynamic": "A Future in Ashes",
-      "description": "The Watcher has seen a future where fanatics, believing themselves enlightened by the ashes of burnt books, put the Capital to the torch. The Seraph's immolation is the origin of this crude misreading of the Flame, and it is her duty to lead her followers better."
+      "description": "The Watcher has seen a future where fanatics, believing themselves enlightened by the ashes of burnt books, put the Sprawl to the torch. The Seraph's immolation is the origin of this crude misreading of the Flame, and it is her duty to lead her followers better."
     }
   },
   "dragons_duelist": {
@@ -152,6 +152,11 @@
       "affinity": 8,
       "dynamic": "Allied Officer",
       "description": "The Entrenched has been waiting for someone with rank to arrive. Craie and Chernozem fought the same enemy, which as far as she is concerned makes him her commanding officer. She will salute, report, and obey without question or hesitation."
+    },
+    "comradewitch": {
+      "affinity": 7,
+      "dynamic": "Allied... Sergeant?",
+      "description": "The Entrenched will find a fellow soldier in the Gunwitch and an allied sergeant in her cat. She will salute it and do her best to interpret and execute its orders."
     },
     "dredge": {
       "affinity": 2,
@@ -551,7 +556,7 @@
     "seraph": {
       "affinity": 2,
       "dynamic": "An Old Failure",
-      "description": "One of the Succubus' congregations came apart exactly as it was meant to: rumour, then suspicion, then schism, and a witch hunter named Mathis kept on a short leash. Burning the girl at the centre of it was supposed to end the work. It did not."
+      "description": "One of the Succubus' congregations came apart exactly as it was meant to: rumour, then suspicion, then schism, and the Witch Hunter kept on a short leash. Burning the girl at the centre of it was supposed to end the work. It did not."
     },
     "voivode": {
       "affinity": 5,
