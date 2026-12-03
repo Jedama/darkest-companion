@@ -48,8 +48,8 @@
   {
     "identifier": "timeless_wood__doomed_town",
     "title": "The Doomed Town",
-    "description": "A market town at the forest's edge, at the foot of the asylum hill, that lived by sending up its bread, linen and attendants. In a single day every soul in it lost their mind, and was carried up the hill to the asylum. Its doors stand open, its meals still sit on the tables and its washing hangs on the lines, and nobody has come back to it.",
-    "summary": "An emptied market town below the asylum hill, whose every soul went mad in a single day.",
+    "description": "A market town at the forest's edge, at the foot of the asylum hill, that lived by sending up its bread, linen and attendants. Every soul in it lost their mind, and was carried up the hill to the asylum. Its doors stand open, its meals still sit on the tables and its washing hangs on the lines, and nobody has come back to it.",
+    "summary": "An emptied market town below the asylum hill, whose every soul went mad.",
     "parent": "kingdom__timeless_wood",
     "children": []
   },
