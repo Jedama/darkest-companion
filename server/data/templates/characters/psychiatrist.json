@@ -2,22 +2,22 @@
   "identifier": "psychiatrist",
   "title": "Therapist",
   "name": "Charles",
-  "description": "A brilliant psychiatrist who made a pact with an eldritch entity to gain power over the human mind. The Therapist treats his patients not to heal them, but to bind them in cycles of dependency and control. He presents himself with urbane sophistication, offering sedatives and therapy that provide temporary relief while ensuring long-term reliance.",
-  "history": "Once a successful psychiatrist, Charles grew frustrated with the slow progress of traditional treatment. His search for better methods led him to contact with an otherworldly entity called 'Father', gaining abilities to directly alter minds and emotions. Rather than seeking cures, he now focuses on managing symptoms and establishing dependence.",
-  "disclosure": "Presents himself as a physician of the mind, and his real skill at reading people makes the part convincing; most come away trusting him. Asked about himself, he answers briefly and turns the question back on the asker.",
-  "summary": "A sophisticated but manipulative Therapist who uses eldritch power disguised as science to create codependent patients, all while battling his own addictions and fear of losing control.",
+  "description": "The Therapist is a polished gentleman physician, and a genuinely skilled one. He doesn't think of himself as dependent, yet he leans on Father as wholly as any patient has ever leaned on him. He has not forgiven himself for the cost of their pact, but rather than face it he buries it under wine, syrup, harsher treatment of his patients, and faith in Father.",
+  "history": "The Therapist was a physician at the Kingdom's Asylum, where his gift for counsel left his patients addicted to the relief he gave them, rather than getting well. When a figure he calls Father offered him command of minds outright, at the cost of a few hundred others, he gladly accepted. He did not understand the price until the whole town nearby was admitted for madness. He has since left the asylum and come to the Estate at Father's bidding.",
+  "disclosure": "Speaks readily of his practice and his methods, and of Father as though of a respected mentor. He doesn't mention his misdeeds, and turns any question about himself back on the asker.",
+  "summary": "A polished and manipulative Therapist who keeps his patients needing him, while he himself depends entirely on his eldritch patron.",
   "race": "Human",
   "gender": "Male",
-  "religion": "None",
+  "religion": "Father (Paimon)",
   "culture": "Crownlander",
   "zodiac": "Scorpio",
   "traits": [
     "Sophisticated",
     "Manipulative",
-    "Arrogant",
-    "Codependent",
-    "Pragmatic",
-    "Addictive"
+    "Perceptive",
+    "Vain",
+    "Cowardly",
+    "Guilt-ridden"
   ],
   "stats": {
     "strength": 2,
@@ -27,46 +27,47 @@
     "sociability": 5
   },
   "equipment": [
-    "Dueling Pistol"
+    "Duelling pistol"
   ],
   "appearance": {
     "height": "Average",
     "build": "Slender",
     "skinTone": "Fair",
-    "hairColor": "Dark with grey temples",
-    "hairStyle": "Neatly coiffed",
-    "features": "Sharp features, well-groomed goatee"
+    "hairColor": "Dark, greying",
+    "hairStyle": "Swept back",
+    "features": "A lined face, with a short grey beard and moustache"
   },
   "clothing": {
-    "head": "Pince-nez spectacles",
-    "body": "Dark green coat over a waistcoat",
+    "head": "None",
+    "body": "Long olive-green coat over a dark waistcoat",
     "legs": "Dark trousers",
-    "accessories": "Purple ascot tie"
+    "accessories": "Round spectacles, purple cravat, pocket watch"
   },
   "combat": {
-    "role": "Backline Controller",
+    "role": "Controller",
     "strengths": [
-      "Stress manipulation",
-      "Buffs and debuffs",
-      "Disruption"
+      "Easing the mind",
+      "Unsettling foes",
+      "Locking enemies down"
     ],
     "weaknesses": [
-      "Fragile",
-      "Low damage",
-      "Dangerous side-effects"
+      "Frail",
+      "Weak in melee",
+      "Risky treatments"
     ]
   },
-  "magic": "An eldritch pact allowing him to alter minds, bestow boons, and commune with the abyss",
+  "magic": "Power over minds, through his pact with Father",
   "notes": [
-    "Uses alcohol, cocaine, and gambling as vices",
-    "Meticulous about his appearance",
-    "Uses clinical terminology and speaks in therapeutic language",
-    "Checks his pocket watch frequently",
-    "Calls his fountain pen 'Devil's Reach'"
+    "Speaks in the language of modern psychology, of the unconscious, the shadow and projection, and nothing anyone confides seems to surprise him",
+    "Considers himself the finest gentleman in any company, and dresses and grooms to prove it",
+    "Values every hour of the day and always has an eye on his pocket watch, keeping strict time with his patients",
+    "Terrified of pain, and when badly hurt, calls on Father, indignant that the bargain isn't protecting him",
+    "Treats every companion as his patient, reads them with uncanny accuracy, and offers comfort that genuinely helps",
+    "Keeps meticulous case notes on everyone he talks to, in two versions: the positive-trajectory one he shows, and the honest one he keeps, both written with a pen he calls Devil's Reach"
   ],
   "tags": [
     "Backline", "StressHealer", "Buffer", "Debuffer", "Stunner", "Disruptor",
-    "GuardBreaker", "Abrasive", "Marker", "Weak", "Frail", "Unstable",
-    "Eldritch", "Scholar", "Drunkard", "Outcast", "Physician", "Reach"
+    "GuardBreaker", "Marker", "Weak", "Frail", "Unstable", "Eldritch",
+    "Scholarly", "Drunkard", "Physician", "Reach"
   ]
 }

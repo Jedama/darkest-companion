@@ -2,67 +2,70 @@
   "identifier": "hqclaimants",
   "title": "Claimants",
   "name": "Genevive & Claude",
-  "description": "The Claimants are twin siblings bound by ambition and an unshakeable conviction that their own stolen birthright will be reclaimed. Both are brilliant strategists who operate as a single unit with unerring coordination. They carry themselves with the imperious certainty of those born to command, treating all others as provincials. No cost is too great, no moral line uncrossable, as long as they have each other.",
-  "history": "Driven from their ancestral home in a far-off land by a succession dispute they refuse to accept as valid, the Claimants have journeyed to the Ancestor's estate seeking forbidden knowledge and eldritch secrets to reclaim their own lost birthright, offering their aid to the cause, their thinly veiled lies framing their presence as an act of largesse.",
-  "summary": "Imperious twin siblings who fight as one, pursuing a stolen birthright with brilliant strategy, boundless contempt for others, and no line they won't cross for each other.",
+  "description": "The Claimants are an imperious pair. The Sister is quick and cold, the mind behind every scheme, and the Brother is a soldier of rigid honour who would die before he let harm reach her. To them, a drop of the right blood is all a claim needs, and how thin it runs matters far less than the power behind it. The Estate, and what lies beneath it, is the trump card that would make every one of their claims come true, and anyone with a better right to it is simply in the way.",
+  "history": "The Claimants are twins of an old house whose blood runs, thinly, through most of the Kingdom's noble lines, and they have always wanted more than they held. Years ago, at one of the Ancestor's debaucheries, the Sister slept with him in hopes of marrying him. She left unsuccessful, but with stolen knowledge of his eldritch research. When the royal court was butchered, they went to the capital to press their claim to the throne, but while they were away, a cousin with a weaker claim won over their own seat and usurped them. They stayed on at the Palace as the Regent's guests until word came that the Ancestor was dead. They set out for the Estate at once, to take what they knew lay beneath it.",
+  "disclosure": "The Sister speaks for them both, and presents their coming as a generous offer of aid to a house in difficulty. The Brother talks too freely and lies badly, so she cuts him off before he says more than he should.",
+  "summary": "A pair of imperious twins, Claimants to thrones and estates alike, come to seize the Ancestor's power as the trump card to see them through.",
   "race": "Human",
-  "gender": "Female & Male",
-  "religion": "Occultism/The Light",
+  "gender": "Female/Male",
+  "religion": "None/The Light",
   "culture": "Crownlander",
   "zodiac": "Gemini",
   "traits": [
     "Ambitious",
-    "Commanding",
-    "Contemptuous",
-    "Synergistic",
-    "Power-hungry"
+    "Imperious",
+    "Scheming",
+    "Honourable",
+    "Devoted",
+    "Ruthless"
   ],
   "stats": {
     "strength": 7,
     "agility": 3,
-    "intelligence": 10,
+    "intelligence": 9,
     "authority": 9,
-    "sociability": 5
+    "sociability": 4
   },
   "equipment": [
-    "Tome",
-    "Polearm",
+    "Stolen tome",
+    "Pistol",
+    "Spear",
     "Shield"
   ],
   "appearance": {
     "height": "Average/Tall",
-    "build": "Elegant/Muscular",
-    "skinTone": "Fair/Fair",
-    "hairColor": "Dark brown/Dark brown",
-    "hairStyle": "Single hair bun with swept-back sides/Well-groomed but receding hairline",
-    "features": "Striking blue eyes, sharp cheekbones/Full, well-groomed beard"
+    "build": "Slender/Broad and heavyset",
+    "skinTone": "Fair/Weathered fair",
+    "hairColor": "Dark brown/Greying brown",
+    "hairStyle": "Braided and pinned up in a bun/Bald crown, the rest worn long",
+    "features": "Sharp features and dark brows/A long, full beard and a stern brow"
   },
   "clothing": {
-    "head": "Ornate earrings/None",
-    "body": "Elegant red dress with high collar/Steel plate armor over doublet",
-    "legs": "Flowing red skirt/Dark trousers with leather boots",
-    "accessories": "Earrings/None"
+    "head": "None/None",
+    "body": "Red and violet gown with a lace jabot/Steel plate over a dark gambeson",
+    "legs": "Long red skirt/Dark trousers and boots",
+    "accessories": "Earrings and a long hairpin/Broad belt"
   },
   "combat": {
-    "role": "Support/Damage",
+    "role": "Support/Guardian",
     "strengths": [
-      "Adaptable tactics",
-      "Synergistic abilities",
-      "Crowd control",
-      "Ally protection",
-      "Healing"
+      "Easing stress",
+      "Repositioning foes",
+      "Shielding allies",
+      "Taking blows"
     ],
     "weaknesses": [
-      "Reliance on each other",
-      "Low Damage"
+      "Low damage"
     ]
   },
-  "magic": "Sorcery",
+  "magic": "Eldritch sorcery, from a stolen tome",
   "notes": [
-    "Sister quotes classical literature and formal poetry; Brother speaks in direct military terms",
-    "Both are intelligent, commanding, and aristocratic in their own unique ways",
-    "Treats each other lovingly, and everyone else with contempt",
-    "Extremely protective of each other, would rather die together than separate"
+    "The Sister speaks with honeyed, patronising courtesy, and holds everyone around her to her own exacting standards of cleanliness and comfort",
+    "The Brother speaks plainly, as the soldier he is, in terms of duty, family and honour",
+    "They take command of any company as a matter of course, and treat everyone else as their retainers",
+    "The Brother holds their claims to be ordained by the Light itself, and sees the Sister's schemes as only hastening what heaven already intends",
+    "The Sister collects leverage on everyone around her, every secret, debt and indiscretion, and uses it to blackmail them when it serves her and her brother",
+    "The Brother suffers from tinnitus, a buzzing in his ears he believes comes from his distaste for their scheming methods"
   ],
   "tags": [
     "Flexible", "Stanceshifter", "Tank", "Healer", "StressHealer", "Guarder",

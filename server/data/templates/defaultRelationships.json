@@ -279,9 +279,9 @@
       "description": "The Claimants cultivated connections with the Heir's father during the Ancestor's gatherings, finding the bloodline useful for their ambitions. The boy himself was hardly worth acknowledging—naive and eager, forever trailing in his father's (and sister's) shadow."
     },
     "psychiatrist": {
-      "affinity": 2,
-      "dynamic": "Condescending Patronage",
-      "description": "The Claimants recall the Therapist as a prestigious but forgettable court employee. His true value was the curious tome they stole from his collection—the very book that guided them to the Estate. To them, the man was merely a means to a much grander end."
+      "affinity": 4,
+      "dynamic": "Patient and Thief",
+      "description": "The buzzing in the Brother's ears quiets only after his sessions with the Therapist, and he trusts the man as he trusts few outside his family. The Sister resents the hold he has on her brother, and has stolen a tome of his. When it is eventually seen, she will feign innocence and claim it came from their family's library."
     },
     "thorn": {
       "affinity": 2,
@@ -439,9 +439,9 @@
   },
   "psychiatrist": {
     "hqclaimants": {
-      "affinity": 2,
-      "dynamic": "Analytical Disdain",
-      "description": "The Psychiatrist holds a unique contempt for his former employers, whom he found insufferably vain. This professional disdain turned to cold fury when they stole a dangerous tome from his library, and he now sees them as reckless thieves meddling with forces they cannot comprehend."
+      "affinity": 4,
+      "dynamic": "A Useful Patient",
+      "description": "The Therapist served the Claimants as household physician during their stay at the Palace, easing the Brother's buzzing unease by telling him what he wants to hear. A tome of his went missing while he was in their service, and when he sees it in the Sister's hands, he will be gravely displeased."
     }
   },
   "rampart": {
