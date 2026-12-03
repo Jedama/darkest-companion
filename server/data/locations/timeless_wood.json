@@ -59,6 +59,9 @@
     "description": "A great old asylum stands alone on a bare hill rising out of the forest, with a single road winding up to its gate. A spired tower rises over the gatehouse, and long wings run out on either side, arcaded along the ground floor and pierced above by rows of small barred windows, one to each cell. When the cells ran out, the town below was laid on cots along the corridors. The handful of remaining attendants sent to the Living City for help, but it did not arrive before the inmates broke loose. Now the gate stands open, the cots are empty, and the corridors are silent.",
     "summary": "A great old asylum on a bare hill in the forest, overrun and then abandoned when its inmates broke out.",
     "parent": "kingdom__timeless_wood",
-    "children": []
+    "children": [],
+    "characters": [
+      "psychiatrist"
+    ]
   }
 ]
