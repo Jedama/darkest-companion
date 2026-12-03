@@ -6,7 +6,7 @@
   "history": "The Yellowfingers arrived at the hamlet shortly after the mysterious disappearance of the Ancestor's previous smuggling crew, establishing their tavern with suspicious speed and efficiency. When chaos erupted after the Ancestor's death, they orchestrated their establishment's partial collapse - a clever cover for expanded operations. Now they maintain a facade of reduced circumstances while their true business flourishes in the shadows.",
   "summary": "The Yellowfingers are calculating and ruthless former tavernkeepers, maintaining a public facade of misfortune while their discreet smuggling operations flourish in the shadows, accompanied by their cat Sovereign.",
   "race": "Human",
-  "gender": "Male & Female",
+  "gender": "Male/Female",
   "culture": "Crownlander",
   "traits": [
     "Calculating",
@@ -20,7 +20,7 @@
     "skinTone": "Fair/Weather-worn",
     "hairColor": "Silver/Graying black",
     "hairStyle": "Elaborate updo/Neatly trimmed",
-    "features": "Knowing smile & sharp eyes/Scarred left eyebrow & calculating gaze"
+    "features": "Knowing smile and sharp eyes/Scarred left eyebrow and calculating gaze"
   },
   "clothing": {
     "head": "None/None",
