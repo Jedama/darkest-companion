@@ -1,11 +1,11 @@
 {
   "identifier": "flagellant",
   "title": "Flagellant",
-  "name": "Damien",
-  "description": "The Flagellant is a religious extremist who discovered divine power through self-inflicted suffering. Now he wanders, seeking fresh torments and offering to consume others' sins by accepting their violence upon his flesh. His scarred body is a living document of devotion.",
-  "history": "The Flagellant was a listless vagrant until drunks beat him bloody in an alley. As his tooth cracked and vision went crimson, he discovered something profound: pain was power, suffering was sacrament. He joined the clergy and worked in the church's dungeons, administering punishment with such zealous fervor that his brethren grew frightened and cast him out. Each wound fueled his rapture. When Death came for him with her scythe, he defied her through sheer ecstasy in suffering.",
+  "name": "Damian",
+  "description": "The Flagellant is a broad, scourged zealot, more scar than skin, met with fear, awe and disgust in equal measure. He delights in pain, and offers to take on the hurts and sins of anyone who will let him. He still counts himself a son of the church that cast him out, and pities its clergy for being too afraid to keep him. To his mind, his scars are the Light's newest testament, and they turned it away unread.",
+  "history": "The Flagellant was a listless pauper, indifferent to his own life, until a beating in the street taught him the power in pain. He found a home among an extremist faction of flagellants within the church, and served in its dungeons as a torturer. His own scourging grew so severe that Death came to claim him, yet he fought her off. After that he only went further, until his worried brethren, seeing no other way to stop him, cast him out. Alone, he came to read his own body as scripture, and it now points him to the Estate, towards the summit of suffering.",
   "disclosure": "Hides nothing, and sees nothing in his past to be ashamed of.",
-  "summary": "A scarred and rapturous Flagellant of the Light, cast out by his own church, who takes others' wounds and sins onto flesh already ruined by devotion.",
+  "summary": "A rapturous Flagellant, cast out of the church for his excesses, who reads his own scars as scripture and seeks the summit of suffering.",
   "race": "Human",
   "gender": "Male",
   "religion": "The Light",
@@ -14,57 +14,59 @@
   "traits": [
     "Zealous",
     "Masochistic",
-    "Devout",
-    "Resilient",
-    "Fervent",
-    "Determined"
+    "Ascetic",
+    "Proud",
+    "Forgiving"
   ],
   "stats": {
     "strength": 7,
-    "agility": 2,
+    "agility": 3,
     "intelligence": 4,
     "authority": 5,
-    "sociability": 2
+    "sociability": 3
   },
   "equipment": [
     "Flail"
   ],
   "appearance": {
     "height": "Average",
-    "build": "Muscular",
-    "skinTone": "Pale, marked with scars",
-    "hairColor": "Black",
-    "hairStyle": "Short and patchy",
-    "features": "Pronounced lips and chin, scars on his back, missing teeth"
+    "build": "Broad and muscular",
+    "skinTone": "Pale",
+    "hairColor": "Black (hidden by hood)",
+    "hairStyle": "Short and patchy (hidden by hood)",
+    "features": "Scarred from head to foot, a heavy jaw, and a grin missing teeth"
   },
   "clothing": {
-    "head": "Hood",
-    "body": "Tattered, blood-stained robes",
-    "legs": "Simple, worn trousers",
-    "accessories": "Spiked crown-like collar"
+    "head": "Bloodstained cream hood, pulled low over the eyes",
+    "body": "Ragged hooded mantle over a bare chest, with dark wrappings on the arms",
+    "legs": "Tattered dark robe skirts, bare feet",
+    "accessories": "Collar of iron spikes, yellow sash, a spiked bracer on his left arm"
   },
   "combat": {
-    "role": "Front-line",
+    "role": "Warrior-priest",
     "strengths": [
-      "Pain resistance",
-      "Religious fervor",
-      "Self-sacrifice"
+      "Bleeding foes",
+      "Healing allies",
+      "Enduring punishment",
+      "Fighting near death"
     ],
     "weaknesses": [
-      "Ranged combat",
-      "Overzealousness",
-      "Mental fortitude"
+      "Short reach",
+      "Self-harm",
+      "Easily enraptured"
     ]
   },
-  "magic": "None",
+  "magic": "The Light, through his suffering",
   "notes": [
-    "Denies himself comfort: turning his back to fires, walks barefoot",
-    "His visible ecstasy when wounded is unsettling to most",
-    "Becomes rapturous when stressed, joyously dispensing pain on himself, enemies, and allies alike"
+    "Speaks in sermons and in a scripture of his own, in archaic verse (with -eth suffixes), of the burden, the way and the Light",
+    "Counts his stitches and studies his scars, will not let a wound close if he can help it, and covets the wounds of others",
+    "Denies himself comforts: he sits with his back to the fire, eats only enough to live, and refuses his share of the take",
+    "Speaks of Death as someone he has bested, a pale horsewoman ruffed in grey petals",
+    "Listless and half-absent when nothing hurts"
   ],
   "tags": [
     "Frontline", "ShortReach", "Tank", "Healer", "StressHealer", "Bleeder",
     "Cleanser", "SelfSufficient", "SelfStress", "Religious", "Unstable", "Brink",
-    "Lowborn"
+    "Lowborn", "Exile"
   ]
 }

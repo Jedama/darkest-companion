@@ -80,6 +80,11 @@
       "dynamic": "A grinning monster",
       "description": "The Watcher has seen the Entrenched's future, standing over pools of blood and piles of massacred bodies, playing her fiddle with her self-satisfied grin."
     },
+    "flagellant": {
+      "affinity": 3,
+      "dynamic": "The long rot",
+      "description": "The Watcher has seen the Flagellant's futures. Few end with him at his summit; in most, he never comes 'unto his maker', instead fighting off Death again and again, until the rot takes him by inches, and he perishes of decay rather than the agony he sought."
+    },
     "heiress": {
       "affinity": 3,
       "dynamic": "Played for a fool",

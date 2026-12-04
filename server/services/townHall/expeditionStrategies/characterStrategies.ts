@@ -187,7 +187,7 @@ export function scorePartyBySocialVitality_Zenith(party: Party, roster: Characte
 
 /**
  * [CHARACTER-SPECIFIC] Minimizes the disparity in suffering within a party,
- * according to the zealous philosophy of the Flagellant (Damien).
+ * according to the zealous philosophy of the Flagellant (Damian).
  *
  * The Flagellant believes all must share in the holy trial of suffering. An
  * ideal party is not one with a strong protector, but a "congregation" of
