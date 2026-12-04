@@ -13,6 +13,7 @@
       "kingdom__crossroads",
       "kingdom__bottoms",
       "kingdom__stillbourne",
+      "kingdom__whitewashed_bastide",
       "kingdom__living_city",
       "kingdom__timeless_wood",
       "kingdom__frostlit_heights",
@@ -66,6 +67,17 @@
     "children": [],
     "characters": [
       "innoc"
+    ]
+  },
+  {
+    "identifier": "kingdom__whitewashed_bastide",
+    "title": "The Whitewashed Bastide",
+    "description": "A walled ducal town on the chalk lowlands near the Craien border, where the hills below the Tundra begin to rise and the Mountain shows on clear days. Its walls, gates and houses are washed white with chalk and lime, and the duke has them washed again every spring, so the town stands stark white against the fields for miles around. Craien ways run deep here: the market speaks both tongues, wine comes in from over the border, and the town is kept by a gendarmerie built on the Craien model, answerable to the duke alone.",
+    "summary": "The Whitewashed Bastide, a walled ducal town on the Craien border, its chalk-white walls kept spotless by order of its duke.",
+    "parent": "kingdom",
+    "children": [],
+    "characters": [
+      "houndmaster"
     ]
   }
 ]

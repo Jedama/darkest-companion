@@ -2,72 +2,70 @@
   "identifier": "houndmaster",
   "title": "Houndmaster",
   "name": "William & Fergus",
-  "description": "An uncommonly compassionate ex-lawman who works in equal partnership with his faithful wolfhound Fergus. Now they hunt together as they always have: Fergus reads the world through scent and instinct, William through experience and deduction. He trusts her judgment absolutely, treating her reactions as intelligence reports. Protective of the innocent and merciless toward the corrupt, he sees little difference between human evil and supernatural horror\u2014both must be hunted down and stopped.",
-  "history": "William was once a dedicated Gendarme, but when searching for a missing woman he stumbled onto corruption within his own ranks, discovering his fellow lawmen had murdered her to cover up their involvement in criminal enterprise. When he reported it through proper channels, he learned the rot extended throughout the command structure. Rather than become complicit, he walked away with Fergus, his wolfhound partner. Now he hunts monsters instead of men, though he's learned the distinction isn't as clear as he once believed.",
-  "disclosure": "Hides nothing.",
-  "summary": "A compassionate ex-lawman who walked away from a corrupt force, hunting monsters alongside the wolfhound whose judgment he trusts above his own.",
+  "description": "The Houndmaster is a former gendarme, tough and uncommonly compassionate, who still believes in the law but no longer in the people who hold it, and whose only unreserved trust is in his wolfhound. They work as equals: she follows the scent and he follows the reasoning, and he weighs her instincts as seriously as his own deductions. Her comfort and safety come before his own.",
+  "history": "The Houndmaster joined the gendarmerie of a ducal town as an ambitious, righteous young man, and served it for many years with a wolfhound as his partner. He found the force crooked in small ways, and came, reluctantly, to accept it. When a young woman went missing, he and his hound tracked her down. They found her dead, killed in a ritual by his chief and superiors; even the town's duke was in on it. With no one to take it to, he told her family the truth, and simply left. He came to the Estate to do unquestionable good.",
+  "disclosure": "Happily tells stories of his years as a gendarme. Of how they ended, he speaks plainly and briefly, and the cheer goes out of his voice.",
+  "summary": "A former gendarme turned Houndmaster, who lost his faith in the force but not in the law, and works as one with the wolfhound he trusts above anyone.",
   "race": "Human",
   "gender": "Male",
   "religion": "None",
   "culture": "Crownlander",
   "zodiac": "Aries",
   "traits": [
-    "Vigilant",
     "Compassionate",
-    "Just",
-    "Protective",
-    "Cautious",
-    "Loyal"
+    "Principled",
+    "Loyal",
+    "Outspoken",
+    "Suspicious",
+    "Disillusioned"
   ],
   "stats": {
-    "strength": 8,
-    "agility": 7,
-    "intelligence": 8,
-    "authority": 9,
-    "sociability": 6
+    "strength": 6,
+    "agility": 5,
+    "intelligence": 7,
+    "authority": 5,
+    "sociability": 7
   },
   "equipment": [
     "Cudgel",
-    "Dog whistle"
+    "Whistle",
+    "Dog treats"
   ],
   "appearance": {
     "height": "Average",
-    "build": "Athletic",
-    "skinTone": "Weathered",
-    "hairColor": "Blonde",
-    "hairStyle": "Short and practical",
-    "features": "Well-kept beard and mustache"
+    "build": "Broad-shouldered",
+    "skinTone": "Fair",
+    "hairColor": "Blond",
+    "hairStyle": "Ear-length, parted down the middle",
+    "features": "A thick, full beard running into a heavy moustache"
   },
   "clothing": {
-    "head": "Red headband",
-    "body": "Gendarme's uniform",
-    "legs": "Sturdy trousers",
-    "accessories": "Belt with pouches"
+    "head": "None",
+    "body": "Green leather jerkin with studded shoulder tabs and rolled leather pauldrons, over a pale shirt",
+    "legs": "Dark trousers and brown boots",
+    "accessories": "Red neckerchief, leather bracers, a flared leather gauntlet on his left arm"
   },
   "combat": {
-    "role": "Field commander & Tracker",
+    "role": "Handler",
     "strengths": [
-      "Versatility",
-      "Strategic thinking",
-      "Targeting",
-      "Scouting"
+      "Marking prey",
+      "Bleeding foes",
+      "Guarding allies",
+      "Easing stress"
     ],
-    "weaknesses": [
-      "Reliance on canine companion",
-      "Lacks singular focus"
-    ]
+    "weaknesses": []
   },
   "magic": "None",
   "notes": [
-    "Hugs his hound for comfort, and always carries dog treats",
-    "His hound is female; he calls her 'girl' and 'princess' affectionately",
-    "Signals his hound with gestures, whistles, and commands",
-    "Openly talks compassionately to his hound, 'What do you say, girl?', etc.",
-    "Uses law enforcement jargon: miscreants, conspirators, apprehend"
+    "Speaks in the formal, slightly officious manner of an old gendarme, with the vocabulary of the job (miscreants, quarry, cohorts, apprehend)",
+    "Speaks of himself and the hound together as 'we', and calls her 'girl', never 'it'",
+    "Reads the hound's ears, hackles and growls aloud for the others, while between the two of them a gesture or a whistle is often enough",
+    "All business on the trail, but off duty he is good for a story from the gendarmerie, most often about his late colleagues Paulson and Saunders",
+    "Wary of whoever is in charge, wanting to know where the money goes and who will bear the cost of their decisions, and speaks up for those with no say"
   ],
   "tags": [
     "Flexible", "StressHealer", "Guarder", "Marker", "MarkSynergy", "Bleeder",
-    "BeastHunter", "Stunner", "Debuffer", "SelfSufficient", "Companion", "Leader",
-    "Strategist", "Vigilant", "Scout", "Just", "Reach", "Sweeper"
+    "BeastHunter", "Stunner", "Debuffer", "SelfSufficient", "Companion", "Strategist",
+    "Vigilant", "Scout", "Just", "Warrior", "Reach", "Sweeper"
   ]
 }
