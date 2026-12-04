@@ -14,6 +14,7 @@
       "kingdom__bottoms",
       "kingdom__stillbourne",
       "kingdom__whitewashed_bastide",
+      "kingdom__eternal_flame",
       "kingdom__living_city",
       "kingdom__timeless_wood",
       "kingdom__frostlit_heights",
@@ -78,6 +79,30 @@
     "children": [],
     "characters": [
       "houndmaster"
+    ]
+  },
+  {
+    "identifier": "kingdom__eternal_flame",
+    "title": "Abbey of the Eternal Flame",
+    "description": "A walled abbey of grey stone standing alone among quiet fields, where an Order of sisters keeps a sacred flame burning in its chapel day and night. Its cloister, gardens and chapel are kept in strict order, and the sisters seldom see anyone from beyond the walls. One wing of the dormitory has been bricked up, its doors and windows filled with newer stone.",
+    "summary": "The Abbey of the Eternal Flame, a walled abbey where an Order of sisters keeps a sacred flame burning day and night.",
+    "parent": "kingdom",
+    "children": [
+      "eternal_flame__oubliette"
+    ],
+    "characters": [
+      "vestal"
+    ]
+  },
+  {
+    "identifier": "eternal_flame__oubliette",
+    "title": "The Oubliette",
+    "description": "A vaulted stone chamber beneath the chapel, given over to torture. A bloodied pillory stands by the door, and a cage hangs beside it with a skeleton still inside. Further in are a chair studded with iron spikes and an iron maiden standing open, with chains and pincers heaped in a crate beside it. A single barred window high in the wall lets in a shaft of light.",
+    "summary": "The abbey's oubliette, a vaulted torture chamber beneath the chapel, lit by a single barred window.",
+    "parent": "kingdom__eternal_flame",
+    "children": [],
+    "characters": [
+      "flagellant"
     ]
   }
 ]

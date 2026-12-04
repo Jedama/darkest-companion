@@ -1,4 +1,11 @@
 {
+  "abomination": {
+    "flagellant": {
+      "affinity": 3,
+      "dynamic": "His exorcist",
+      "description": "The Abomination will know the hooded torturer at once, as the man whose lash woke the beast. He does not blame him, and believes he was right to try."
+    }
+  },
   "arsonist": {
     "falconer": {
       "affinity": 3,
@@ -79,6 +86,11 @@
       "affinity": 2,
       "dynamic": "A grinning monster",
       "description": "The Watcher has seen the Entrenched's future, standing over pools of blood and piles of massacred bodies, playing her fiddle with her self-satisfied grin."
+    },
+    "flagellant": {
+      "affinity": 3,
+      "dynamic": "The long rot",
+      "description": "The Watcher has seen the Flagellant's futures. Few end with him at his summit; in most, he never comes 'unto his maker', instead fighting off Death again and again, until the rot takes him by inches, and he perishes of decay rather than the agony he sought."
     },
     "heiress": {
       "affinity": 3,
@@ -187,10 +199,15 @@
     }
   },
   "flagellant": {
-    "vestal": {
+    "abomination": {
       "affinity": 2,
-      "dynamic": "Disdainful Reverence",
-      "description": "The Flagellant remembers the Vestal from the Abbey's dungeons, where he was her torturer. She fled her divine retribution rather than embracing sacred suffering. Her strength under his hands intrigued him then, but her defiance filled him with scorn and pity."
+      "dynamic": "An unfinished exorcism",
+      "description": "The Flagellant was sent to drive a demon out of the Abomination, and the beast that woke under his lash proved him right. He revelled in the wounds it gave him, but the exorcism was never finished, and the demon must still be purged."
+    },
+    "vestal": {
+      "affinity": 4,
+      "dynamic": "The one who fled",
+      "description": "The Flagellant was the Vestal's torturer in the oubliette, and gave her pain as a sacrament. She fled from it, and he pities her as one who ran from something holy."
     }
   },
   "heiress": {
@@ -262,6 +279,13 @@
       "description": "The Highwayman takes his role as the Heir's guard seriously, viewing the nervous scholar's safety as part of his quest for absolution."
     }
   },
+  "hollow_knight": {
+    "jester": {
+      "affinity": 3,
+      "dynamic": "Beneath notice",
+      "description": "To the Hollow Knight, the Jester was a pauper his liege kept at court for amusement, as much a musician as a fool to be laughed at, though he has been telling some of the Jester's stories as his own."
+    }
+  },
   "hood": {
     "greymane": {
       "affinity": 1,
@@ -306,6 +330,13 @@
       "affinity": 2,
       "dynamic": "Cruel Satisfaction",
       "description": "The Claimants witnessed the Wretch's fall, finding amusement at the minor noble family's spectacular disgrace. His new life in the sewers only heightens their amusement."
+    }
+  },
+  "jester": {
+    "hollow_knight": {
+      "affinity": 3,
+      "dynamic": "Grim amusement",
+      "description": "The Jester remembers the Hollow Knight as one of the knights who looked down on him at court. He will find it very funny that the knight escaped the feast only to die here instead."
     }
   },
   "kheir": {
@@ -623,14 +654,14 @@
   },
   "vestal": {
     "flagellant": {
-      "affinity": 2,
-      "dynamic": "Righteous Fury",
-      "description": "The Vestal remembers the tortures the Flagellant inflicted in the Abbey's dungeons, the punisher for her failures. To her, he represented the cruelty of blind devotion—a symbol of what she overcame and now stands against."
+      "affinity": 1,
+      "dynamic": "Her torturer",
+      "description": "The Vestal remembers the Flagellant as the torturer who worked on her in the oubliette, smiling as though every lash were a blessing. She will not willingly stand near him."
     },
     "seraph": {
       "affinity": 6,
       "dynamic": "Awe",
-      "description": "Even within the Abbey's walls, the Vestal heard whispered legends of the Seraph—a warrior-saint burned at the stake who rose transformed by divine fire. Her divine purpose shows the Light's true path."
+      "description": "Even within abbey walls, the Vestal heard whispered legends of the Seraph—a warrior-saint burned at the stake who rose transformed by divine fire. Her divine purpose shows the Light's true path."
     }
   },
   "voivode": {
