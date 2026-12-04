@@ -262,6 +262,13 @@
       "description": "The Highwayman takes his role as the Heir's guard seriously, viewing the nervous scholar's safety as part of his quest for absolution."
     }
   },
+  "houndmaster": {
+    "bounty_hunter": {
+      "affinity": 3,
+      "dynamic": "Bought justice",
+      "description": "The Houndmaster heard that his chief and superiors were slaughtered by an infamous bounty hunter, and will quickly put it together. He bears no grudge against a hired implement, nor against grief that could find no other recourse, but will not call it justice."
+    }
+  },
   "hqclaimants": {
     "duchess": {
       "affinity": 3,
