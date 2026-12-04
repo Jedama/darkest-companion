@@ -16,9 +16,22 @@
     "description": "The ruins of a small kingdom on the Loess plain, its walls built wide enough to enclose fields and orchards as well as the town, so that it could feed itself through a long siege. Inside them stand the shells of foundries and gunsmiths' works, cold now, with the river docks silted up and the fields gone back to grass. The walls were breached in the end, and the people who outlived the siege carry a wolf-curse, the last desperate resort of their former king. A few of them still live among the ruins.",
     "summary": "The walled ruins of a gunsmith kingdom on the Loess plain, whose surviving people carry their king's wolf-curse.",
     "parent": "loess",
-    "children": [],
+    "children": [
+      "gilneas__butterfly_cottage"
+    ],
     "characters": [
       "greymane"
+    ]
+  },
+  {
+    "identifier": "gilneas__butterfly_cottage",
+    "title": "The Butterfly Cottage",
+    "description": "A low cottage of timber and fieldstone deep in an old wood, under a thatch gone green with moss. Its garden of herbs and wildflowers has grown tall and loose, and butterflies crowd it in every season, even in winter. Inside, a hearth, a rocking chair, a quilted bed and shelves of jars and dried flowers stand as they were left, and the door hangs open.",
+    "summary": "The Butterfly Cottage, a moss-thatched cottage deep in an old wood, its overgrown garden full of butterflies in every season.",
+    "parent": "loess__gilneas",
+    "children": [],
+    "characters": [
+      "hood"
     ]
   },
   {
