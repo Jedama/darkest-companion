@@ -193,9 +193,9 @@
   },
   "flagellant": {
     "vestal": {
-      "affinity": 2,
-      "dynamic": "Disdainful Reverence",
-      "description": "The Flagellant remembers the Vestal from the Abbey's dungeons, where he was her torturer. She fled her divine retribution rather than embracing sacred suffering. Her strength under his hands intrigued him then, but her defiance filled him with scorn and pity."
+      "affinity": 4,
+      "dynamic": "The one who fled",
+      "description": "The Flagellant was the Vestal's torturer in the oubliette, and gave her pain as a sacrament. She fled from it, and he pities her as one who ran from something holy."
     }
   },
   "heiress": {
@@ -628,14 +628,14 @@
   },
   "vestal": {
     "flagellant": {
-      "affinity": 2,
-      "dynamic": "Righteous Fury",
-      "description": "The Vestal remembers the tortures the Flagellant inflicted in the Abbey's dungeons, the punisher for her failures. To her, he represented the cruelty of blind devotion—a symbol of what she overcame and now stands against."
+      "affinity": 1,
+      "dynamic": "Her torturer",
+      "description": "The Vestal remembers the Flagellant as the torturer who worked on her in the oubliette, smiling as though every lash were a blessing. She will not willingly stand near him."
     },
     "seraph": {
       "affinity": 6,
       "dynamic": "Awe",
-      "description": "Even within the Abbey's walls, the Vestal heard whispered legends of the Seraph—a warrior-saint burned at the stake who rose transformed by divine fire. Her divine purpose shows the Light's true path."
+      "description": "Even within abbey walls, the Vestal heard whispered legends of the Seraph—a warrior-saint burned at the stake who rose transformed by divine fire. Her divine purpose shows the Light's true path."
     }
   },
   "voivode": {
