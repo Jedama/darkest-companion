@@ -1,4 +1,11 @@
 {
+  "abomination": {
+    "flagellant": {
+      "affinity": 3,
+      "dynamic": "His exorcist",
+      "description": "The Abomination will know the hooded torturer at once, as the man whose lash woke the beast. He does not blame him, and believes he was right to try."
+    }
+  },
   "arsonist": {
     "falconer": {
       "affinity": 3,
@@ -192,6 +199,11 @@
     }
   },
   "flagellant": {
+    "abomination": {
+      "affinity": 2,
+      "dynamic": "An unfinished exorcism",
+      "description": "The Flagellant was sent to drive a demon out of the Abomination, and the beast that woke under his lash proved him right. He revelled in the wounds it gave him, but the exorcism was never finished, and the demon must still be purged."
+    },
     "vestal": {
       "affinity": 4,
       "dynamic": "The one who fled",
