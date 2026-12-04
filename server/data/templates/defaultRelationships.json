@@ -279,6 +279,13 @@
       "description": "The Highwayman takes his role as the Heir's guard seriously, viewing the nervous scholar's safety as part of his quest for absolution."
     }
   },
+  "hollow_knight": {
+    "jester": {
+      "affinity": 3,
+      "dynamic": "Beneath notice",
+      "description": "To the Hollow Knight, the Jester was a pauper his liege kept at court for amusement, as much a musician as a fool to be laughed at, though he has been telling some of the Jester's stories as his own."
+    }
+  },
   "hood": {
     "greymane": {
       "affinity": 1,
@@ -323,6 +330,13 @@
       "affinity": 2,
       "dynamic": "Cruel Satisfaction",
       "description": "The Claimants witnessed the Wretch's fall, finding amusement at the minor noble family's spectacular disgrace. His new life in the sewers only heightens their amusement."
+    }
+  },
+  "jester": {
+    "hollow_knight": {
+      "affinity": 3,
+      "dynamic": "Grim amusement",
+      "description": "The Jester remembers the Hollow Knight as one of the knights who looked down on him at court. He will find it very funny that the knight escaped the feast only to die here instead."
     }
   },
   "kheir": {
