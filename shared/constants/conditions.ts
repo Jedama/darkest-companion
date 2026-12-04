@@ -132,6 +132,9 @@ export const VIRTUES = {
 
   medical:
     "The Rescuer's faith in his own craft goes total. He announces each thing he is about to do and why it will work, treats everyone in turn without waiting to be asked, doses whoever is fraying with gas, sets the hounds to work, and reminds the party — and himself — exactly what he is. He promises outcomes no one could guarantee, which he does anyway; in this state he is generally right.",
+
+  frivolous:
+    "The Hood's mind slips clear of the fight altogether, leaving only bright, empty cheer in its place. She drifts through the fighting admiring her nails, humming obscene ditties, and urging the others to sing or dance. Her speech turns lighter and singsong, drifting from featherbeds to whether they are the wolves themselves, while nothing urgent anyone says can reach her.",
 } as const;
 
 /**
@@ -179,17 +182,18 @@ export const CONDITION_DISPLAY_NAMES: Record<ConditionType, string> = {
   focused: "Focused",
 
   // --- Character-Specific Virtues ---
-  eclipsed: "Eclipsed",         // Innocent
-  clarified: "Clarified",       // Resonant
-  vengeful: "Vengeful",         // Meister
-  exuvian: "Exuvian",           // Homunculus
-  epiphany: "Epiphany",         // Monk
-  farseeing: "Farseeing",       // Thorn
-  unbreakable: "Unbreakable",   // Steel Driver
-  dynamic: "Dynamic",           // Steel Driver
-  resilient: "Resilient",       // Steel Driver
+  eclipsed: "Eclipsed",          // Innocent
+  clarified: "Clarified",        // Resonant
+  vengeful: "Vengeful",          // Meister
+  exuvian: "Exuvian",            // Homunculus
+  epiphany: "Epiphany",          // Monk
+  farseeing: "Farseeing",        // Thorn
+  unbreakable: "Unbreakable",    // Steel Driver
+  dynamic: "Dynamic",            // Steel Driver
+  resilient: "Resilient",        // Steel Driver
   protectorateb: "Protectorate", // Rescuer
-  medical: "Humanitarian",      // Rescuer
+  medical: "Humanitarian",       // Rescuer
+  frivolous: "Frivolous",        // Hood
 };
 
 export function getConditionDisplayName(condition: ConditionType): string {
