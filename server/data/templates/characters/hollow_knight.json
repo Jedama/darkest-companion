@@ -1,0 +1,71 @@
+{
+  "identifier": "hollow_knight",
+  "title": "Hollow Knight",
+  "name": "Tristan",
+  "description": "The Hollow Knight is more husk than human, a body the Comet's stone and crystal has almost finished taking, though his face still carries most of its human features. What keeps it moving is his own terror of death, which the crystal feeds on and which never quite leaves him. He holds it down by stepping back and listening for the heartbeat in the crystal glowing through his chestplate, until it slows. To everyone else, he is the proud and capable knight he has always been.",
+  "history": "The Hollow Knight held high rank at a royal court, where the Queen fell in love with him. He tried to refuse her advances, but in the end he couldn't. When the King found out, she gave him up under a beating, and the court, unable to hang him without admitting why, poisoned him instead. When he survived, they sent him east with a commission: worrying reports from a farmstead on the coast, where a railway crew had gone missing. Desperate for his name back, he died fighting the husks the Comet had made of them. But crystals had taken root, and with his mind intact he rose again.",
+  "disclosure": "Speaks fondly of his liege's court, presents himself as a knight still on its commission, sent to deal with the farmstead, and insists the crystal wounded him rather than killed him.",
+  "summary": "A proud and dutiful Hollow Knight, a disgraced courtier who died fighting the Comet's husks and rose with his mind intact, living on a fear of death he holds in check.",
+  "race": "Husk",
+  "gender": "Male",
+  "religion": "None",
+  "culture": "Crownlander",
+  "zodiac": "Cancer",
+  "traits": [
+    "Dutiful",
+    "Gentle",
+    "Seasoned",
+    "Proud",
+    "Lovesick"
+  ],
+  "stats": {
+    "strength": 7,
+    "agility": 3,
+    "intelligence": 5,
+    "authority": 7,
+    "sociability": 7
+  },
+  "equipment": [
+    "Crystal sword"
+  ],
+  "appearance": {
+    "height": "Tall",
+    "build": "Broad",
+    "skinTone": "Ashen (hidden by faceplate)",
+    "hairColor": "White",
+    "hairStyle": "Long, loose from beneath his helm",
+    "features": "Teal crystal jutting from his skull, a crystalline heart, and a full white moustache (face hidden by faceplate)"
+  },
+  "clothing": {
+    "head": "Helm with a pale faceplate shaped like a skull, kept down",
+    "body": "Heavy steel plate with a breach at the chest",
+    "legs": "Steel greaves and sabatons",
+    "accessories": "Tattered red cape"
+  },
+  "combat": {
+    "role": "Vanguard",
+    "strengths": [
+      "Holding the line",
+      "Calming the frightened",
+      "Absorbing blows",
+      "Self-healing"
+    ],
+    "weaknesses": [
+      "Slow",
+      "Low damage"
+    ]
+  },
+  "magic": "Kept alive by crystal that feeds on fear",
+  "notes": [
+    "Laughs 'Kahaha' in boastful confidence, 'Fahaha' in self-satisfaction, and snorts 'Fah' in dismissal",
+    "Speaks of the court in the present tense, telling stories of it as though he will soon be back among them",
+    "For someone so big and proud, surprisingly good at steadying the frightened, a calm he learned to turn on himself in the farmstead",
+    "Loves teaching in the thick of a fight, pointing out an enemy's stagger and footwork to whoever is beside him",
+    "Measures himself by whether his father would be proud of him"
+  ],
+  "tags": [
+    "Frontline", "Tank", "SelfSufficient", "StressHealer", "SelfStress",
+    "ArmorPiercer", "Bleeder", "Disruptor", "Weak", "Backloaded",
+    "Warrior", "Noble", "Unaging", "Exile", "Vigilant", "Eldritch"
+  ]
+}
