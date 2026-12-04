@@ -2,70 +2,71 @@
   "identifier": "hood",
   "title": "Hood",
   "name": "Tilly",
-  "description": "The Hood is a strange and enigmatic child who stumbles around, lost in her own imaginary world, chasing her cat and butterfly companions she thinks are real, all while talking nonsense to herself. She is unsettling in her childish demeanor and soft words. Unaware to herself, she possesses an unnatural sense for finding lost things and an ability to stumble out of danger at the perfect moment.",
-  "history": "The Hood was seen as unnerving by those around her, talking to herself with a complete disregard for her surroundings. Voluptuous yet cherubic for her young age and unwanted by her family, she was sent off to her local brothel. She was eventually kicked out due to her lack of reaction as the men took her. Roaming the world, her ethereal friends eventually brought her to the Hamlet.",
-  "disclosure": "Happily describes the world she sees.",
-  "summary": "A dreamy, unsettling child adrift in an imagined world of her own, whose obliviousness conceals an uncanny knack for finding the lost and stumbling clear of harm.",
+  "description": "The Hood is a young girl who has never come back from her trauma, and drifts through the world in a light, dreamy daze. Nothing can reach her: she meets horror and kindness with the same airy cheer, her mind half in her grandmother's garden. Woodland spirits no one else can see keep her company: a cat she plays with, butterflies she follows, and a wolf she flees. She stumbles around haphazardly and aimlessly yet possesses an uncanny ability to make it out unscathed.",
+  "history": "The Hood grew up in a forest cottage with her grandmother and their house cat. When her grandmother fell ill she went for help and brought back a huntsman, unaware of the wolf-curse he carried. She managed to stumble away, and hid while he devoured her grandmother. Trapped in the cottage afterwards, starving and delirious with grief, she took a bite of what was left. She began seeing her butterflies, and followed them into the woods. At a nearby town she was caught and sold to a brothel, where she spent a few years in an ingénue daze. The butterflies led her to the Estate.",
+  "disclosure": "Talks as though everyone shares her dream world, where the cottage and her grandmother are as they always were, and does not acknowledge anything to the contrary.",
+  "summary": "A dreamy, dissociated Hood, a young girl lost in a daze since her grandmother's death, who follows woodland spirits only she can see and stumbles unscathed through danger.",
   "race": "Human",
   "gender": "Female",
   "religion": "None",
-  "culture": "Crownlander",
+  "culture": "Loessian",
   "zodiac": "Pisces",
   "traits": [
-    "Enigmatic",
-    "Soft",
-    "Uncaring",
-    "Enticing",
-    "Daydreaming",
-    "Absent"
+    "Dreamy",
+    "Cheerful",
+    "Gentle",
+    "Oblivious",
+    "Scatterbrained",
+    "Haunted"
   ],
   "stats": {
     "strength": 1,
     "agility": 7,
     "intelligence": 2,
-    "authority": 1,
+    "authority": 0,
     "sociability": 4
   },
   "equipment": [
-    "Satchel bag"
+    "Satchel"
   ],
   "appearance": {
     "height": "Short",
     "build": "Buxom",
     "skinTone": "Fair",
-    "hairColor": "Orange",
-    "hairStyle": "Shoulder length and curly",
-    "features": "Soft and cherubic features, smooth skin, full chest with freckles"
+    "hairColor": "Copper",
+    "hairStyle": "Curled, framing her face (mostly hidden by hood)",
+    "features": "A round, freckled face"
   },
   "clothing": {
-    "head": "Red hood",
-    "body": "Skimpy, frilly top",
-    "legs": "Short white skirt",
-    "accessories": "Bridal garter"
+    "head": "Pale rose hood",
+    "body": "Pale rose cloak over a ruffled white bodice",
+    "legs": "Red-and-white ruffled skirt, red-cuffed boots",
+    "accessories": "Red-cuffed gloves, bridal garter"
   },
   "combat": {
-    "role": "Collector",
+    "role": "Forager",
     "strengths": [
-      "Finding things",
-      "Uncanny dodges",
-      "Disruption"
+      "Dodging blows",
+      "Foraging supplies",
+      "Finding valuables"
     ],
     "weaknesses": [
-      "Stumbles allies",
-      "Frail"
+      "Not a fighter",
+      "Frail",
+      "Underfoot"
     ]
   },
-  "magic": "None",
+  "magic": "Woodland spirits",
   "notes": [
-    "Her nonsensical monologues often seems to circle back to her grandmother",
-    "Rarely says anything even remotely relevant to what she responds to",
-    "Wildly flails her arms when she stumbles",
-    "Habitually lifts her skirt, flashing what's beneath",
-    "Her bag seems to hold an endless supplies of pies, from her grandmother",
-    "Whacks enemies with her satchel bag"
+    "Speaks in a light, sing-song chatter, her talk forever drifting back to her grandmother, the woods and the cottage as they were before her trauma",
+    "Talks to the cat and the butterflies as though everyone can see them, is puzzled but unbothered when told nothing is there, and keeps glancing behind her for the wolf",
+    "Follows her own train of thought rather than the conversation, answering sideways or not at all, and drifts off after her butterflies when left waiting",
+    "Stumbles constantly, and goes head over heels with arms windmilling and legs kicking, always barely catching herself",
+    "Fills her satchel with pies, mushrooms, flowers and odd keepsakes picked up along the way, and goes drowsy and sluggish after too many sweets",
+    "Lives unbothered in her own dreamy world, and meets horrors or rough demands with sweet, blank passivity rather than pushing back"
   ],
   "tags": [
-    "Dancer", "Weak", "Frail", "Healer", "Bleeder", "Disruptor",
-    "Hider", "Scavenger", "Child", "Outcast", "Unstable", "Lowborn"
+    "Dancer", "Weak", "Frail", "Healer", "Bleeder", "Disruptor", "Child",
+    "Hider", "Scavenger", "Companion", "Outcast", "Lowborn"
   ]
 }

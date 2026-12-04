@@ -262,6 +262,13 @@
       "description": "The Highwayman takes his role as the Heir's guard seriously, viewing the nervous scholar's safety as part of his quest for absolution."
     }
   },
+  "hood": {
+    "greymane": {
+      "affinity": 1,
+      "dynamic": "Another huntsman",
+      "description": "The Hood will flee from the Cursed's second shape on sight, and won't stay near the man either."
+    }
+  },
   "houndmaster": {
     "bounty_hunter": {
       "affinity": 3,
