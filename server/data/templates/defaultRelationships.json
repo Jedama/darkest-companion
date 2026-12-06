@@ -2,28 +2,28 @@
   "abomination": {
     "flagellant": {
       "affinity": 3,
-      "dynamic": "His exorcist",
+      "dynamic": "His Exorcist",
       "description": "The Abomination will know the hooded torturer at once, as the man whose lash woke the beast. He does not blame him, and believes he was right to try."
     }
   },
   "arsonist": {
     "falconer": {
       "affinity": 3,
-      "dynamic": "Recognition and suspicion",
+      "dynamic": "Recognition and Suspicion",
       "description": "The Arsonist has hunted the Talon Brigands for years and knows their marks — the leathers, the trained birds, the way they work a road. He will place the Falconer early and be certain of it."
     }
   },
   "bluesman_bet": {
     "mambo": {
       "affinity": 5,
-      "dynamic": "A warning he ignored",
+      "dynamic": "A Warning He Ignored",
       "description": "The Bluesman went to the priestess once, back when he could see. She warned him that a bargain at a crossroads will cost him dearly, but he did it anyway."
     }
   },
   "commandant": {
     "entrenched": {
       "affinity": 7,
-      "dynamic": "Obedient soldier",
+      "dynamic": "Obedient Soldier",
       "description": "Obedience is the core of any military, and failure to follow the Commandant's orders always meant a bullet to the back of the skull. The Entrenched proves Craie's military discipline must be better than he previously thought, as she will strive to do literally anything he asks."
     },
     "monitor": {
@@ -50,7 +50,7 @@
   "comradewitch": {
     "uncrownedS": {
       "affinity": 3,
-      "dynamic": "Watched by birds",
+      "dynamic": "Watched by Birds",
       "description": "The Gunwitch has noticed she is being trailed by crows and bird-folk in the shadows, but is not aware her sisters have sent the Uncrowned order of assassins after her."
     }
   },
@@ -79,27 +79,27 @@
   "dragon_watcher": {
     "antiquarian": {
       "affinity": 5,
-      "dynamic": "A student he needs",
+      "dynamic": "A Student He Needs",
       "description": "The Watcher has seen many of this woman's futures, where she ends up a common robber on a road, obsessed by her greed. Destroying one master has set her on this path, and she will need someone to guide her. He intends to be that person."
     },
     "entrenched": {
       "affinity": 2,
-      "dynamic": "A grinning monster",
+      "dynamic": "A Grinning Monster",
       "description": "The Watcher has seen the Entrenched's future, standing over pools of blood and piles of massacred bodies, playing her fiddle with her self-satisfied grin."
     },
     "flagellant": {
       "affinity": 3,
-      "dynamic": "The long rot",
+      "dynamic": "The Long Rot",
       "description": "The Watcher has seen the Flagellant's futures. Few end with him at his summit; in most, he never comes 'unto his maker', instead fighting off Death again and again, until the rot takes him by inches, and he perishes of decay rather than the agony he sought."
     },
     "heiress": {
       "affinity": 3,
-      "dynamic": "Played for a fool",
+      "dynamic": "Played for a Fool",
       "description": "The Watcher has seen the Heiress' future, and her inevitable encounter with the Ancestor everyone believes dead. Thereafter, she shall 'come unto her maker'."
     },
     "kheir": {
       "affinity": 4,
-      "dynamic": "Played for a fool",
+      "dynamic": "Played for a Fool",
       "description": "The Watcher has seen the Heir's future, and his inevitable encounter with the Ancestor everyone believes dead. Thereafter, he shall 'come unto his maker'."
     },
     "seraph": {
@@ -111,12 +111,12 @@
   "dragons_duelist": {
     "thorn": {
       "affinity": 6,
-      "dynamic": "A famous name",
+      "dynamic": "A Famous Name",
       "description": "The Dragon's Duelist grew up hearing about the Rose (Thorn), the court's celebrated champion."
     },
     "duchess": {
       "affinity": 5,
-      "dynamic": "A famous name",
+      "dynamic": "A Famous Name",
       "description": "The Dragon's Duelist knows the Duchess, the finest blade at court."
     }
   },
@@ -143,7 +143,7 @@
     },
     "dragons_duelist": {
       "affinity": 4,
-      "dynamic": "Trade school",
+      "dynamic": "Trade School",
       "description": "The Duchess knew the Dragon by reputation, but always doubted that old brutish warlord turned fencer knew anything about proper form."
     }
   },
@@ -201,12 +201,12 @@
   "flagellant": {
     "abomination": {
       "affinity": 2,
-      "dynamic": "An unfinished exorcism",
+      "dynamic": "An Unfinished Exorcism",
       "description": "The Flagellant was sent to drive a demon out of the Abomination, and the beast that woke under his lash proved him right. He revelled in the wounds it gave him, but the exorcism was never finished, and the demon must still be purged."
     },
     "vestal": {
       "affinity": 4,
-      "dynamic": "The one who fled",
+      "dynamic": "The One Who Fled",
       "description": "The Flagellant was the Vestal's torturer in the oubliette, and gave her pain as a sacrament. She fled from it, and he pities her as one who ran from something holy."
     }
   },
@@ -282,21 +282,21 @@
   "hollow_knight": {
     "jester": {
       "affinity": 3,
-      "dynamic": "Beneath notice",
+      "dynamic": "Beneath Notice",
       "description": "To the Hollow Knight, the Jester was a pauper his liege kept at court for amusement, as much a musician as a fool to be laughed at, though he has been telling some of the Jester's stories as his own."
     }
   },
   "hood": {
     "greymane": {
       "affinity": 1,
-      "dynamic": "Another huntsman",
+      "dynamic": "Another Huntsman",
       "description": "The Hood will flee from the Cursed's second shape on sight, and won't stay near the man either."
     }
   },
   "houndmaster": {
     "bounty_hunter": {
       "affinity": 3,
-      "dynamic": "Bought justice",
+      "dynamic": "Bought Justice",
       "description": "The Houndmaster heard that his chief and superiors were slaughtered by an infamous bounty hunter, and will quickly put it together. He bears no grudge against a hired implement, nor against grief that could find no other recourse, but will not call it justice."
     }
   },
@@ -335,7 +335,7 @@
   "jester": {
     "hollow_knight": {
       "affinity": 3,
-      "dynamic": "Grim amusement",
+      "dynamic": "Grim Amusement",
       "description": "The Jester remembers the Hollow Knight as one of the knights who looked down on him at court. He will find it very funny that the knight escaped the feast only to die here instead."
     }
   },
@@ -352,7 +352,7 @@
     },
     "grave_robber": {
       "affinity": 1,
-      "dynamic": "An appalling tale",
+      "dynamic": "An Appalling Tale",
       "description": "The Heir knows the Grave Robber's husband from the ledgers of local nobility, and remembers his death as a sad one: a man in his prime, taken by sudden illness, leaving a young widow and a ruined estate. Her brazen flaunting of her mariticide will appal him."
     },
     "greymane": {
@@ -416,12 +416,12 @@
   "maid": {
     "duchess": {
       "affinity": 4,
-      "dynamic": "A Survivor, and hope?",
+      "dynamic": "A survivor, and hope?",
       "description": "The Maid came to the Estate and its courtyard to find her Mistress, who attended the Ancestor's final ball and never came back. The Duchess was at that ball, and while she did get infected, she survived with her wits intact. Maybe there is hope the Maid's Mistress did, too?"
     },
     "wanderer": {
       "affinity": 3,
-      "dynamic": "A legend",
+      "dynamic": "A Legend",
       "description": "The Maid has heard rumors of the Wanderer, a disgraced ronin who roams the isles, unbestable in single combat."
     }
   },
@@ -509,7 +509,7 @@
     },
     "succubus": {
       "affinity": 3,
-      "dynamic": "Warned by the hounds",
+      "dynamic": "Warned by the Hounds",
       "description": "The Rescuer has no complaint about the hooded pilgrim that he could put into words, but his hounds will not go near her and he trusts them over his own judgement."
     }
   },
@@ -521,7 +521,7 @@
     },
     "entrenched": {
       "affinity": 4,
-      "dynamic": "An endearing anomaly",
+      "dynamic": "An Endearing Anomaly",
       "description": "The Resonant alone sees that the Entrenched does not fit in here. Her lines are thinner, her eyes are the wrong shape. The artstyle she is drawn in is simply not 'accurate'. She will ponder why she is here. Perhaps even the creator has biases?"
     }
   },
@@ -576,7 +576,7 @@
     },
     "rampart": {
       "affinity": 2,
-      "dynamic": "The same thing",
+      "dynamic": "The Same Thing",
       "description": "The Ostvengr Kaisergarde and the Slayer corps went down into the Maw together, and most of the survivors came back carrying eldritch parasites. Though the Slayer tried to fight it, the empire sealed them both away, one in a shell and the other in a casket."
     }
   },
@@ -595,7 +595,7 @@
     },
     "rescuer": {
       "affinity": 3,
-      "dynamic": "Refused by animals",
+      "dynamic": "Refused by Animals",
       "description": "Dogs, like most beasts, are immediately drawn to the Succubus, but the Rescuer's hounds will refuse to come near her."
     },
     "seraph": {
@@ -619,7 +619,7 @@
   "thorn": {
     "dragons_duelist": {
       "affinity": 5,
-      "dynamic": "The hall's product",
+      "dynamic": "The Hall's Product",
       "description": "The Thorn knew the swordmaster called the Dragon by reputation, and the academy he taught at."
     },
     "duchess": {
@@ -648,14 +648,14 @@
   "uncrownedS": {
     "comradewitch": {
       "affinity": 2,
-      "dynamic": "A standing contract",
+      "dynamic": "A Standing Contract",
       "description": "The Uncrowned order has been hired to assassinate the Gunwitch by the sisters of her coven."
     }
   },
   "vestal": {
     "flagellant": {
       "affinity": 1,
-      "dynamic": "Her torturer",
+      "dynamic": "Her Torturer",
       "description": "The Vestal remembers the Flagellant as the torturer who worked on her in the oubliette, smiling as though every lash were a blessing. She will not willingly stand near him."
     },
     "seraph": {
@@ -699,7 +699,7 @@
   "warrior_of_sunlight": {
     "zenith": {
       "affinity": 7,
-      "dynamic": "A welcome surprise",
+      "dynamic": "A Welcome Surprise",
       "description": "Sol Invictus is a dying faith, and the Sunlight Warrior long ago accepted that he would outlive it and go on as its last devotee. But this Zenith, wearing its sun and holding to its four virtues, proves him otherwise. For now, at least."
     }
   },
