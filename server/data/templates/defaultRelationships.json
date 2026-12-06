@@ -77,6 +77,11 @@
     }
   },
   "dragon_watcher": {
+    "anoint": {
+      "affinity": 6,
+      "dynamic": "The Last Hope",
+      "description": "The Watcher has seen the Anointed's future: fighting until his end, unhailed and alone. But the Hope he will kindle, the very last of it, will outlive him, and it might just prove enough for what's to come."
+    },
     "antiquarian": {
       "affinity": 5,
       "dynamic": "A Student He Needs",
