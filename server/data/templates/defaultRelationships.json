@@ -6,6 +6,13 @@
       "description": "The Abomination will know the hooded torturer at once, as the man whose lash woke the beast. He does not blame him, and believes he was right to try."
     }
   },
+  "anoint": {
+    "offering": {
+      "affinity": 3,
+      "dynamic": "Nameless Unease",
+      "description": "The Anointed will want to help the Offering, yet something about her will unsettle him so deeply that he cannot bear to stay near her, and he will not know why."
+    }
+  },
   "arsonist": {
     "falconer": {
       "affinity": 3,
@@ -452,6 +459,11 @@
     }
   },
   "occultist": {
+    "offering": {
+      "affinity": 3,
+      "dynamic": "The Beast's Kin",
+      "description": "The Occultist will recognise the heart chained to the Offering as a Shambler's, and know that something is growing in her. For all his curiosity, he would rather see it dead, but the black-beast knows its kin and will not let him act against it."
+    },
     "prefect": {
       "affinity": 7,
       "dynamic": "A Long Correspondence",
