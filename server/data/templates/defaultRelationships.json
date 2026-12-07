@@ -444,13 +444,6 @@
       "description": "Bird-folk all look alike to the Man-at-Arms, but he remembers the Arbiter. Years into fighting wars as a common soldier, he came upon a squad of deserters being gunned down by their own kind and pulled two of them out."
     }
   },
-  "meister": {
-    "sisters": {
-      "affinity": 4,
-      "dynamic": "The Hojok's Pair",
-      "description": "The Meister knows of the sisters by reputation — the Scholar and the Warrior, who won victory after victory for a hojok in a province the emperor's court watched with some concern. He had not expected to find only one of them standing here, and would like to know which, and what became of the other."
-    }
-  },
   "monitor": {
     "commandant": {
       "affinity": 4,
@@ -576,13 +569,6 @@
       "affinity": 1,
       "dynamic": "The Annihilators",
       "description": "The Sibyl worships the Radiance, another beaten branch of the same faith, and a former rival of the Light. Crusades led by the Seraph were sent to snuff them out for good. Walking in search of other survivors, her hatred for their annihilators will never fade."
-    }
-  },
-  "sisters": {
-    "meister": {
-      "affinity": 4,
-      "dynamic": "The Emperor's Prodigy",
-      "description": "The Sisters heard of the boy in the emperor's court, appointed absurdly young, and assumed he had died with the rest of it. Finding him alive and this far west is a surprise; finding him certain that nothing under the Estate is worth having is a disappointment."
     }
   },
   "slayer": {
