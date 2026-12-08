@@ -94,6 +94,11 @@
       "dynamic": "A Student He Needs",
       "description": "The Watcher has seen many of this woman's futures, where she ends up a common robber on a road, obsessed by her greed. Destroying one master has set her on this path, and she will need someone to guide her. He intends to be that person."
     },
+    "crusader": {
+      "affinity": 6,
+      "dynamic": "He Must Make It",
+      "description": "The Watcher has searched countless futures for one where the world survives what waits beneath the Estate, and the cataclysmic 'Recalibration' to follow. He found one, and it begins with the Crusader 'finding redemption on the old road'. He must make it."
+    },
     "entrenched": {
       "affinity": 2,
       "dynamic": "A Grinning Monster",
@@ -108,6 +113,11 @@
       "affinity": 3,
       "dynamic": "Played for a Fool",
       "description": "The Watcher has seen the Heiress' future, and her inevitable encounter with the Ancestor everyone believes dead. Thereafter, she shall 'come unto her maker'."
+    },
+    "highwayman": {
+      "affinity": 6,
+      "dynamic": "He Must Make It",
+      "description": "The Watcher has searched countless futures for one where the world survives what waits beneath the Estate, and the cataclysmic 'Recalibration' to follow. He found one, and it begins with the Highwayman 'finding redemption on the old road'. He must make it."
     },
     "kheir": {
       "affinity": 4,
