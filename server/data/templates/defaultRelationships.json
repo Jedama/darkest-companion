@@ -347,11 +347,6 @@
       "affinity": 2,
       "dynamic": "Parlour Steel",
       "description": "The sister found the celebrated court champion beneath notice—a commoner performer, however decorated. The brother paid closer attention, in his way: he rated her skill honestly and dismissed her discipline entirely, dueling being play-war for spectators while real wars are won with polearms and formations. Her maiming struck them both as an unremarkable end to an unserious pursuit."
-    },
-    "wretch": {
-      "affinity": 2,
-      "dynamic": "Cruel Satisfaction",
-      "description": "The Claimants witnessed the Wretch's fall, finding amusement at the minor noble family's spectacular disgrace. His new life in the sewers only heightens their amusement."
     }
   },
   "jester": {
@@ -714,13 +709,6 @@
       "affinity": 7,
       "dynamic": "A Welcome Surprise",
       "description": "Sol Invictus is a dying faith, and the Sunlight Warrior long ago accepted that he would outlive it and go on as its last devotee. But this Zenith, wearing its sun and holding to its four virtues, proves him otherwise. For now, at least."
-    }
-  },
-  "wretch": {
-    "hqclaimants": {
-      "affinity": 2,
-      "dynamic": "Faded Bitterness",
-      "description": "The Wretch remembers the Claimants from his days at court—ambitious nobles who embodied everything he once aspired to be. Though the bitterness has long since faded among his rats, their presence is an uncomfortable reminder of the life he abandoned."
     }
   },
   "zenith": {
