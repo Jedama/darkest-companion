@@ -622,6 +622,13 @@
       "description": "The Succubus has known him for centuries and has never once been impressed. He was a provincial lord who bought immortality and has spent it since telling everyone about it. She likes him anyway, in the way one likes an old dog, and she will accept his protection without thanking him for it."
     }
   },
+  "tempest": {
+    "prefect": {
+      "affinity": 4,
+      "dynamic": "Beyond Any Boon",
+      "description": "The Tempest will be baffled by the Prefect's techniques: divine power that no god would, or could, bestow on a mortal."
+    }
+  },
   "thorn": {
     "dragons_duelist": {
       "affinity": 5,
