@@ -79,8 +79,8 @@
     },
     "seraph": {
       "affinity": 5,
-      "dynamic": "Former Commander",
-      "description": "The Crusader served under the Seraph and believed her burned face and manifest powers were proof of the Light's grace. He followed her into wars without question. He has not seen her since he left her crusade."
+      "dynamic": "A Girl From Home",
+      "description": "The Crusader and the Seraph come from the same countryside, and he remembers her as a little girl at the harvest festivals, years before she was burned. When famine drove him to war, he chose to join her cause, and he followed her without question until he could not. He has not seen her since he left."
     }
   },
   "dragon_watcher": {
@@ -549,9 +549,9 @@
   },
   "seraph": {
     "crusader": {
-      "affinity": 3,
-      "dynamic": "Fallen Servant",
-      "description": "The Seraph valued the Crusader as a capable commander whose devotion to the Light seemed unquestioned. When he walked away from her crusade, she marked him as another soul too weak to uphold righteous judgment."
+      "affinity": 6,
+      "dynamic": "Gone Home, She Hoped",
+      "description": "The Seraph knows that the Crusader, a capable commander who served many years in her crusade, came from the same region as her. When he left, the voice made her name him faithless, but secretly she was glad he was able to return home, to his family. She will not expect to find him here, so far from them."
     },
     "sibyl_ms": {
       "affinity": 2,
