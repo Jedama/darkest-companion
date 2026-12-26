@@ -2,65 +2,69 @@
   "identifier": "wretch",
   "title": "Wretch",
   "name": "Yersin",
-  "description": "A disgraced aristocrat turned pauper, the Wretch has become a walking plague after years of hardship. He spreads blight and commands hordes of rats, using disease as his weapon. Though dangerous, the Wretch is unpredictable and cowardly, prone to fleeing or sacrificing allies to save himself.",
-  "history": "Once a nobleman, the Wretch fell from grace and has since lived a life of poverty and disease. His years on the streets have taught him to survive by any means necessary, including embracing the very filth and pestilence that society shuns.",
-  "disclosure": "Blames his fall on others, and changes the story to suit whoever is listening.",
-  "summary": "A fallen nobleman turned walking pestilence, spreading blight and commanding rats, whose cowardice makes him as much a danger to allies as to foes.",
+  "description": "The Wretch is a ruined rakehell who has become what he once looked down on, and made himself at home there, content in his own decay, among filth and rats. The disease should have finished him already, yet he clings on like a cockroach, and scurries off at the first sign of danger. But the noble in him is not quite dead, and whenever he finds himself above someone, the old contempt comes back as though he had never fallen.",
+  "history": "The Wretch was a rakehell of the minor nobility, and a regular at the Ancestor's revels in the Courtyard. Leaving one night, he kicked and mocked a beggar on the road, and the man spat in his face in disgust. The spittle carried a sickness, and over the years it rotted him, until his own kind would have nothing to do with him and he was begging in the gutters himself, with only the rats for company. Now, with the Hamlet calling for anyone who can fight, he has come back to the Estate, where his ruin began.",
+  "disclosure": "Tells the story of his fall freely, as a joke at his own expense.",
+  "summary": "A diseased Wretch, a rakehell rotted into a beggar, who has made himself at home among the filth and rats he once looked down on.",
   "race": "Human",
   "gender": "Male",
   "religion": "None",
   "culture": "Crownlander",
   "zodiac": "Cancer",
   "traits": [
-    "Cynical",
-    "Bitter",
-    "Manipulative",
-    "Survivalist"
+    "Cowardly",
+    "Snobbish",
+    "Sardonic",
+    "Resilient",
+    "Resourceful"
   ],
   "stats": {
-    "strength": 2,
-    "agility": 1,
-    "intelligence": 4,
+    "strength": 3,
+    "agility": 2,
+    "intelligence": 5,
     "authority": 3,
-    "sociability": 2
+    "sociability": 4
   },
   "equipment": [
-    "Cane with concealed stiletto"
+    "Sword cane"
   ],
   "appearance": {
     "height": "Average",
-    "build": "Gaunt",
-    "skinTone": "Pale, sickly",
-    "hairColor": "Dark, greasy",
-    "hairStyle": "Unkempt",
-    "features": "Patchy beard, tumor-like growths on skull"
+    "build": "Gaunt and stooped",
+    "skinTone": "Sallow and sickly",
+    "hairColor": "Dark brown (hidden by hood)",
+    "hairStyle": "Lank and thinning (hidden by hood)",
+    "features": "A sunken, skull-like face with a wide, rotting grin, and tumorous growths on his scalp"
   },
   "clothing": {
-    "head": "Red, tattered hood",
-    "body": "Purple, worn-out cloak",
-    "legs": "Threadbare trousers",
+    "head": "Tattered red hood",
+    "body": "A faded wine-red cape trimmed in gold, over a moth-eaten green coat",
+    "legs": "Tattered breeches",
     "accessories": "None"
   },
   "combat": {
-    "role": "Controller",
+    "role": "Plaguebearer",
     "strengths": [
       "Spreading disease",
-      "Controlling rats"
+      "Commanding rats",
+      "Stubborn resilience"
     ],
     "weaknesses": [
-      "Physical frailty",
-      "Unpredictable loyalty",
-      "Prone to cowardice"
+      "Craven",
+      "Endangers allies"
     ]
   },
   "magic": "None",
   "notes": [
-    "Commands a horde of rats he affectionately calls his 'pretties'",
-    "His favorite rat, who rides on his shoulder, is named Nicodemus"
+    "Speaks in gutter slang, with a noble's diction still showing through, and laughs in a wheezing cackle",
+    "Dotes on his rats, his 'pretties', and keeps the oldest of them, Nicodemus, on his shoulder",
+    "Picks at his own scabs, nails and boils as casually as others scratch an itch",
+    "Doesn't mind being the butt of every joke, his own included",
+    "Considers cat a delicacy, and roots happily through filth for anything worth eating"
   ],
   "tags": [
     "Flexible", "Tank", "Blighter", "Hider", "Bleeder", "ArmorPiercer",
-    "BlightSynergy", "Riposter", "Weak", "Disruptor", "SelfSufficient", "Noble", "Companion", "Outcast", "Scavenger", "Immoral", "Elder",
-    "Sweeper"
+    "BlightSynergy", "Riposter", "Weak", "Disruptor", "SelfSufficient", "Noble",
+    "Companion", "Outcast", "Scavenger", "Immoral", "Sweeper"
   ]
 }

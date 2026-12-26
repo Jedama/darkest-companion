@@ -2,8 +2,8 @@
   {
     "identifier": "haenara",
     "title": "Haenara",
-    "description": "A great island far to the east, mountainous and terraced, where an emperor reigns and warlords rule. The imperial court holds the mandate, the ceremonies, and the capital; the warlords hold the passes, the fields, and the men, and settle their disputes without troubling the throne. Haenara's craftsmen are its pride: clockwork, gunpowder, medicine, and star-charts pass west along the trade routes and fetch absurd prices from people who cannot make them. The Sunward Isles lie scattered off its coast.",
-    "summary": "A mountainous island empire in the far east, famed for its craftsmen, where the emperor reigns and the warlords rule.",
+    "description": "A great island far to the east, mountainous and terraced, where an emperor reigns and the hojok, its provincial lords, rule. The imperial court holds the mandate, the ceremonies, and the capital; the hojok hold the passes, the fields, and the men, and settle their disputes without troubling the throne. Haenara's craftsmen are its pride: clockwork, gunpowder, medicine, and star-charts pass west along the trade routes and fetch absurd prices from people who cannot make them. The Sunward Isles lie scattered off its coast.",
+    "summary": "A mountainous island empire in the far east, famed for its craftsmen, where the emperor reigns and the hojok rule.",
     "parent": "world",
     "children": [
       "haenara__haeseong",
@@ -13,8 +13,8 @@
   {
     "identifier": "haenara__haeseong",
     "title": "Haeseong",
-    "description": "The imperial capital, a walled city of tiled roofs stacked up a mountainside, with the palace at the top and the workshops and markets spreading below. Raiders came up from the harbour some years ago and cut their way to the palace before anyone understood they were not merchants; the city buried its dead, replaced its guard, and went on trading. A warlord holds it now, and the emperor's ceremonies continue much as before.",
-    "summary": "The walled imperial capital of Haenara, sacked once and still standing, held now by a warlord.",
+    "description": "The imperial capital, a walled city of tiled roofs stacked up a mountainside, with the palace at the top and the workshops and markets spreading below. Raiders came up from the harbour some years ago and cut their way to the palace before anyone understood they were not merchants; the city buried its dead, replaced its guard, and went on trading. A hojok holds it now, and the emperor's ceremonies continue much as before.",
+    "summary": "The walled imperial capital of Haenara, sacked once and still standing, held now by a hojok.",
     "parent": "haenara",
     "children": [
       "haeseong__bitgung",
@@ -43,8 +43,8 @@
   {
     "identifier": "haenara__cheolseong",
     "title": "Cheolseong",
-    "description": "A warlord's fortress inland, black-walled and built into a pass, holding more soldiers than the capital and answering to the throne only in writing. Its lord takes in orphans from the villages he burns and raises them as his own officers, which has produced both the finest tacticians in Haenara and a great many quiet murders among them. The victory feasts here are famous, and are held in a hall with the doors barred from outside.",
-    "summary": "A warlord's black-walled fortress in the mountain passes, where captured orphans are raised into officers.",
+    "description": "A hojok's fortress inland, black-walled and built into a mountain pass, answering to the throne only in writing. Merchants crossing the pass pay their toll at its gate. In its yards, the hojok's soldiers, picked young for their looks as much as their strength, drill in teal lamellar with jade flowers in their hair, and are taught to recite poetry as well as they fight.",
+    "summary": "A hojok's black-walled fortress in a mountain pass, whose young soldiers are trained in poetry as well as war.",
     "parent": "haenara",
     "children": [],
     "characters": [

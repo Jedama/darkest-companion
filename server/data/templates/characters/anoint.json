@@ -2,10 +2,10 @@
   "identifier": "anoint",
   "title": "Anointed",
   "name": "Axel",
-  "description": "The Anointed is a bird-man in purple and steel who read the holy texts of the human church and found himself described in them. He preaches it to anyone who will hold still, and treats every companion as a member of his flock, warmly and without a trace of irony. Bird-folk are tolerated rather than embraced, and the churches of the Light will not accept one as their saviour, which he takes as a test rather than an answer.",
-  "history": "He was raised among humans and read their scriptures until he found himself in them, and has spent his life since trying to prove the claim by simply being it. Most of the clergy will not hear it from a bird, though a few have begun to wonder. He had wings once, and lost them fighting a cosmic thing in the dark (the Shambler), whose name he has never learned.",
+  "description": "The Anointed is a wingless bird-folk preacher, certain he is the shepherd the Light's scriptures promise to humankind. With his flock behind his shield, he inspires hope against the dark. Many refuse a bird as their saviour; their doubts he meets, no matter how they tear at him, by reciting his verses louder.",
+  "history": "The Anointed was raised among humans, and grew up reading their scriptures. They told of a shepherd to humankind who would rekindle the Flame and bring Hope to all those trapped in the dark, and he became certain that they spoke of him. Striving to live up to it, he dove from the sky to save a band of the faithful from a horror of the Outer Spheres. At the cost of his wings, he managed to bring one out alive. He has gathered a following within the church, though most of its clergy will not hear of a bird messiah. He has come to the Estate, the darkest place he has found, to light it, and to prove the doubters wrong.",
   "disclosure": "Proclaims what he is to anyone who will listen. His doubt he shows no one.",
-  "summary": "A zealous and warm-hearted Anointed, a bird-man who found himself described in the human church's scriptures and has been trying to prove it ever since.",
+  "summary": "A zealous, wingless Anointed, a bird-folk preacher who believes himself the shepherd the Light's scriptures promise to humankind.",
   "race": "Bird-folk",
   "gender": "Male",
   "religion": "The Light",
@@ -13,10 +13,10 @@
   "zodiac": "Aries",
   "traits": [
     "Zealous",
-    "Conciliatory",
     "Warm",
     "Grandiose",
-    "Doubting"
+    "Protective",
+    "Dogged"
   ],
   "stats": {
     "strength": 6,
@@ -47,20 +47,21 @@
   "combat": {
     "role": "Warrior-priest",
     "strengths": [
-      "Healing",
-      "Guarding allies",
-      "Resilient"
+      "Shielding his flock",
+      "Healing allies",
+      "Inspiring allies"
     ],
     "weaknesses": [
-      "No ranged attacks"
+      "Short reach"
     ]
   },
   "magic": "Healing bestowed by the Light",
   "notes": [
-    "Quotes chapter and verse constantly, and can produce a relevant one for any situation: 'Verse XXVI: ...'",
-    "Loud and fervent in public, but surprisingly quiet and gentle among trusted company",
-    "Understands the Coven, the bird-folk freedom militia, but rejects their methods",
-    "Lost his wings, and misses flying badly"
+    "Recites the prophecies he believes foretell him, by verse ('Verse XXIV: ...')",
+    "Speaks formally, in the measured register of a churchman, but lets slip mild oaths when strained",
+    "Does not eat meat, preferring seeds and bread",
+    "Finds proof of the prophecy in every small fortune, and the Light's unknowable plan in every misfortune",
+    "Misses flying, and still preens the stumps of his wings"
   ],
   "tags": [
     "Frontline", "Tank", "Guarder", "Healer", "Buffer", "Marker",

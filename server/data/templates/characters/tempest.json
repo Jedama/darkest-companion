@@ -2,10 +2,10 @@
   "identifier": "tempest",
   "title": "Tempest",
   "name": "Vetra",
-  "description": "The Tempest is a dragon-folk woman who was a god until recently and has not adjusted to the loss. She commands where she means to ask and condescends where she means to comfort, and is nonetheless the first to heal a wound and the last to let anyone fall. Mortality is an indignity she has not accepted, though she is finding some of it unexpectedly wonderful.",
-  "history": "The Tempest was a god, with devout followers she loved and bestowed boons upon, until she was cast down and left in a mortal body, and the Pantheon let it happen. She has come to the Estate to kill whatever orchestrated her fall and take back what is hers.",
-  "disclosure": "Says plainly that she was a god. She forbids anyone to ask about her fall.",
-  "summary": "An imperious and lightning-wielding Tempest, a dethroned god in a mortal body, come to take her divinity back.",
+  "description": "The Tempest is a fallen god of storms who still carries herself as one, haughty and impatient with the mortals around her, yet fierce in their defence. She understands the workings of the world as only one who helped run it could, down to its currents and atoms, and from mortal materials she has built a gauntlet to channel what remains of her power, far beyond anything this age could make. But a storm submits to no vessel, and its lightning still burns her and the people she fights to keep alive.",
+  "history": "The Tempest was a god of storms in the Pantheon. She loved her worshippers, yet ruled them strictly, and punished the unjust so harshly that she earned a reputation for cruelty. Unbeknownst to her, a rival among the gods had been scheming, and with the rest too languid to oppose him, he cast her down and left her mortal. What remained of her storm burned through her flesh, but refusing to be stranded powerless, she built a gauntlet to channel it. She has come to the Estate for a power she has long known lay beneath it, one great enough to make her a god again.",
+  "disclosure": "Speaks freely of having been a god, but treats questions about how she fell as impertinence. She frames her presence here as a god's duty.",
+  "summary": "An imperious, lightning-wielding Tempest, a dethroned god in a mortal body, come to reclaim her divinity.",
   "race": "Dragon-folk",
   "gender": "Female",
   "religion": "None",
@@ -13,16 +13,18 @@
   "zodiac": "Libra",
   "traits": [
     "Imperious",
+    "Callous",
+    "Impatient",
     "Curious",
-    "Protective",
-    "Determined"
+    "Determined",
+    "Protective"
   ],
   "stats": {
     "strength": 4,
     "agility": 5,
     "intelligence": 9,
     "authority": 9,
-    "sociability": 5
+    "sociability": 3
   },
   "equipment": [
     "Electric gauntlet"
@@ -33,32 +35,33 @@
     "skinTone": "Dark blue-grey scales",
     "hairColor": "None",
     "hairStyle": "None",
-    "features": "A horned draconic skull and clawed hands"
+    "features": "Horns, a crest of spines, a draconic snout, and clawed hands"
   },
   "clothing": {
     "head": "None",
     "body": "Layered dark robes over pale wrappings, with a spiked shoulder mantle",
     "legs": "Dark trousers and heavy boots",
-    "accessories": "Crystal-set gauntlet, high collar"
+    "accessories": "High collar"
   },
   "combat": {
     "role": "Caster",
     "strengths": [
-      "Lightning",
-      "Buffing the party",
+      "Devastating lightning",
+      "Paralysing foes",
       "Healing"
     ],
     "weaknesses": [
-      "Spells hurt herself",
-      "Frail"
+      "Shocks herself and allies",
+      "Mortal frailty"
     ]
   },
-  "magic": "Electricity, channelled through her gauntlet",
+  "magic": "Divine lightning, channelled through a gauntlet of her making",
   "notes": [
-    "Calls everyone lesser, and does not hear herself doing it",
-    "Explains the workings of the world unprompted, and in terms nobody follows",
-    "Investigating mortal sensation with genuine delight\u2014pain, wine, sex\u2014and unembarrassed about it",
-    "Misses her past badly, but forbids anyone from asking about it"
+    "Addresses people with deliberate, gracious condescension, as a god would her worshippers",
+    "Speaks in science far beyond the era, of atoms, transistors and rectifiers",
+    "Detests the pain and hunger of her new mortal body, and death frightens her above all",
+    "Has taken to mortal vices: drink, gambling and sex",
+    "Her temper shows as static crackling at her claws, and the air around her often smells of ozone"
   ],
   "tags": [
     "Flexible", "Frail", "Buffer", "Healer", "Disruptor", "Riposter",

@@ -2,65 +2,67 @@
   "identifier": "seraph",
   "title": "Seraph",
   "name": "Joan",
-  "description": "A devout warrior who hears the voice of 'The Light', the Seraph has transformed from a humble farmer to a zealous crusader. Burned and scarred from a near-death experience, she now serves as a vessel for divine power, though the true nature of the entity guiding her remains ambiguous.",
-  "history": "Born into poverty, the Seraph's life changed when she began hearing voices from The Light. Believing herself chosen, she took up arms, causing a schism in the church. Hunted by the Witch Hunter, she was captured and sentenced to burn. During her execution, a miraculous intervention saved her, and though leaving her horribly scarred it elevated her to a figure of deity, and she went on to lead many holy crusades. Now, guided by the voice, she has come to the Hamlet to purge evil.",
-  "disclosure": "Speaks openly of the voice and what it asks of her, as a saint is expected to. Her doubts she shows no one.",
-  "summary": "A burned and scarred farmer-turned-crusader who survived her own execution, wielding holy fire at the command of a voice whose nature no one can verify.",
+  "description": "The Seraph is a burned peasant girl, long gone from her family's farm, whom the faithful call a saint, for the Light's voice speaks through her. Fervently devout and dependent on his guidance, she fasts and welcomes pain to hear him more clearly. The weaker she grows, the more fully he fills her, until he speaks with her mouth. He asks for war and pyres, and no matter how they weigh on her, too many have put their hope in her for her to falter.",
+  "history": "The Seraph was a peasant girl who heard a divine voice telling her that her countryside's famine was the Light's judgement on a faithless land, and that she must rally the faithful to purge it of its sinners. Her neighbours condemned her as a heretic and burned her at the stake, but her patron saved her from the flames, and the people who had condemned her eventually began following her. In time the church itself took up her teaching, and the voice has since led her through crusade after crusade, putting foreign armies to the sword and heretics to the pyre. Now it has sent her to the Estate.",
+  "disclosure": "Speaks freely of the voice, and of her burning as his miracle. Her fear and her longing for home she shows no one.",
+  "summary": "A devout Seraph, a peasant girl hailed as a living saint and vessel of the Light, who misses home but understands she must lead the faithful.",
   "race": "Human",
   "gender": "Female",
   "religion": "The Light",
   "culture": "Crownlander",
   "zodiac": "Aries",
   "traits": [
-    "Zealous",
     "Devout",
-    "Conflicted",
     "Protective",
+    "Dutiful",
+    "Dependent",
     "Judgmental",
-    "Haunted"
+    "Homesick"
   ],
   "stats": {
-    "strength": 8,
+    "strength": 6,
     "agility": 2,
     "intelligence": 4,
     "authority": 7,
     "sociability": 4
   },
   "equipment": [
-    "Holy sword",
-    "Holy shield"
+    "Sword",
+    "Shield"
   ],
   "appearance": {
     "height": "Average",
-    "build": "Athletic",
-    "skinTone": "Severely scarred",
+    "build": "Frail (hidden by plate)",
+    "skinTone": "Burn-scarred from head to foot (hidden by plate)",
     "hairColor": "None",
-    "hairStyle": "Burnt away",
-    "features": "Charred, burnt skin"
+    "hairStyle": "Burned away (hidden by helm)",
+    "features": "A face ruined by fire (hidden by visage)"
   },
   "clothing": {
-    "head": "Mask to hide scarred face",
-    "body": "Full plate armor",
-    "legs": "Armored leggings",
+    "head": "Crowned helm with a mail coif and a metal visage",
+    "body": "Full plate",
+    "legs": "Mail skirt over plate greaves",
     "accessories": "None"
   },
   "combat": {
-    "role": "Warrior",
+    "role": "Guardian",
     "strengths": [
-      "Divine protection",
-      "Cleansing flames",
-      "Unwavering faith"
+      "Shielding",
+      "Divine fire",
+      "Voice stronger as vessel falters"
     ],
     "weaknesses": [
-      "Very fragile body beneath armor",
+      "Fragile body",
       "Unsettling presence"
     ]
   },
-  "magic": "Holy fire",
+  "magic": "Divine fire, bestowed by the voice",
   "notes": [
-    "Hears voices claiming to be 'The Light'",
-    "Occasionally regrets leaving her simple life",
-    "Can momentarily manifest angelic wings"
+    "When the voice speaks through her, it never says 'I', calling her 'this vessel', 'this form' or 'this one'",
+    "Quotes the Verses by chapter and verse ('III-XIV: ...')",
+    "Speaks a peasant's plain speech, straining for 'thine' and 'thou' and getting them slightly wrong",
+    "A child of famine, she saves every crust and bone, reads the sky for rain, and judges the soil for fertility",
+    "Keeps her plate on and her visage down, never letting anyone see what the fire left of her"
   ],
   "tags": [
     "Frontline", "Immobile", "Tank", "Guarder", "Marker", "MarkSynergy",
