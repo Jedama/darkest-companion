@@ -599,18 +599,18 @@
   "sibyl_ms": {
     "crusader": {
       "affinity": 1,
-      "dynamic": "The Annihilators",
-      "description": "The Sibyl worships the Radiance, another beaten branch of the same faith, and a former rival of the Light. Crusades the Crusader marched with were sent to snuff them out for good. Walking in search of other survivors, her hatred for their annihilators will never fade."
+      "dynamic": "One of Them",
+      "description": "The Sibyl will recognise the Crusader's tabard from the day her coven was slaughtered. Her hatred for him will never fade."
     },
     "omenseeker": {
-      "affinity": 1,
-      "dynamic": "The Flame's Work",
-      "description": "The Inquisition of the Flame burns all who do not follow the Light, the Sibyl's people among them. The Sibyl hates them for what they do."
+      "affinity": 2,
+      "dynamic": "Fear of the Rosette",
+      "description": "The Sibyl survived the crusades, but the Inquisition still burns what they missed. From the moment she sees the Omen Seeker's rosette, she will not pray where anyone can hear."
     },
     "seraph": {
-      "affinity": 1,
-      "dynamic": "The Annihilators",
-      "description": "The Sibyl worships the Radiance, another beaten branch of the same faith, and a former rival of the Light. Crusades led by the Seraph were sent to snuff them out for good. Walking in search of other survivors, her hatred for their annihilators will never fade."
+      "affinity": 0,
+      "dynamic": "The Shining One",
+      "description": "The Sibyl watched from hiding as the Seraph slaughtered her coven, down to the children, shining all the while like something holy. She hates no one alive more."
     }
   },
   "slayer": {
