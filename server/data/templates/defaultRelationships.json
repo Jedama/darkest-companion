@@ -177,13 +177,13 @@
   "eagle": {
     "aesthete": {
       "affinity": 2,
-      "dynamic": "What He Fights",
-      "description": "The Arbiter walked away from the Coven and its methods, and has spent every day since being sure enough of that. Then a lord arrives keeping bird-folk as household ornaments, groomed and owned. The man is not cruel and does not think himself an enemy, which is worse. The Arbiter will be civil, because saying anything true would mean explaining who he is."
+      "dynamic": "What They Were For",
+      "description": "The Arbiter deserted the bird-folk Coven for what it had become, but the Aesthete, with his servants in livery and chains, is exactly what it was founded to fight. He will be civil, for as long as he can."
     },
     "man_at_arms": {
       "affinity": 8,
       "dynamic": "The Debt",
-      "description": "When the Arbiter's squad was hunted down for deserting, a stranger arrived in the middle of it and fought the Coven off long enough for two of them to get clear. The Arbiter never learned why a human soldier would do that for a bird, and never got the chance to ask. He owes this man his life and intends to say so at the first opportunity."
+      "description": "The Arbiter will recognise the Man-at-Arms as the stranger who saved him from the bird-folk Coven. He never learned why a human would do that for a bird, and means to ask him, and to thank him."
     }
   },
   "entrenched": {
