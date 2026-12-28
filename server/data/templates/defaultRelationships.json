@@ -481,6 +481,16 @@
       "affinity": 4,
       "dynamic": "Prospect",
       "description": "The Monitor faced Chernozem's officers across the Black Earth for fifty years and thinks well of them. The commandant here, with no war behind him, is a man without a posting. That makes him useful, and the Monitor means to make the offer early."
+    },
+    "rampart": {
+      "affinity": 7,
+      "dynamic": "His Rook",
+      "description": "The Monitor long wielded the Rampart as his rook, and considers his requisition both a necessity and a given for the rise of New Ostvengr."
+    },
+    "slayer": {
+      "affinity": 5,
+      "dynamic": "Not Yet a Pawn",
+      "description": "The Monitor deployed and supplied the Slayer's corps for decades. This one was never among his pawns, but he senses the loyalty still buried within him. He'll serve."
     }
   },
   "occultist": {
