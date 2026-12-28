@@ -3,7 +3,7 @@
     "flagellant": {
       "affinity": 3,
       "dynamic": "His Exorcist",
-      "description": "The Abomination will know the hooded torturer at once, as the man whose lash woke the beast. He does not blame him, and believes he was right to try."
+      "description": "The Abomination will know the Flagellant at once, as the hooded torturer whose lash woke the beast. He does not blame him, and believes he was right to try."
     }
   },
   "anoint": {
@@ -24,7 +24,7 @@
     "mambo": {
       "affinity": 5,
       "dynamic": "A Warning He Ignored",
-      "description": "The Bluesman went to the priestess once, back when he could see. She warned him that a bargain at a crossroads will cost him dearly, but he did it anyway."
+      "description": "The Bluesman went to the Mambo once, back when he could see. She warned him that a bargain at a crossroads would cost him dearly, but he did it anyway."
     }
   },
   "commandant": {
@@ -92,7 +92,7 @@
     "antiquarian": {
       "affinity": 5,
       "dynamic": "A Student He Needs",
-      "description": "The Watcher has seen many of this woman's futures, where she ends up a common robber on a road, obsessed by her greed. Destroying one master has set her on this path, and she will need someone to guide her. He intends to be that person."
+      "description": "The Watcher has seen many of the Antiquarian's futures, where she ends up a common robber on a road, obsessed by her greed. Destroying one master has set her on this path, and she will need someone to guide her. He intends to be that person."
     },
     "crusader": {
       "affinity": 6,
@@ -449,12 +449,12 @@
     "succubus": {
       "affinity": 5,
       "dynamic": "Two Borrowed Faces",
-      "description": "The Lamia wears a borrowed face herself, and will recognise another glamour on sight. She will not be charmed by it."
+      "description": "The Lamia wears a borrowed face herself, and will recognise the Succubus's glamour on sight. She will not be charmed by it."
     },
     "thrall": {
       "affinity": 4,
       "dynamic": "The Final Match",
-      "description": "The Lamia sat among the spectators at the pit-fighter's last match, and watched the beloved champion crushed to pulp—watched the adoring crowd turn, in a breath, into a mob. She knows better than most how quickly worship curdles, though that day she watched as one of the crowd."
+      "description": "The Lamia sat among the spectators at the Thrall's last match, and watched the beloved champion crushed to pulp, and the adoring crowd turn, in a breath, into a mob. She knows better than most how quickly worship curdles, though that day she watched as one of the crowd."
     }
   },
   "maid": {
@@ -507,7 +507,7 @@
     "succubus": {
       "affinity": 3,
       "dynamic": "Seen Through",
-      "description": "The Occultist has studied the infernal courts, and will see what is under the pilgrim's robe the first time he looks at her properly. The glamour will not hold against him."
+      "description": "The Occultist has studied the infernal courts, and will see what the Succubus is beneath her pilgrim's robe the first time he looks at her properly. The glamour will not hold against him."
     }
   },
   "omenseeker": {
@@ -526,7 +526,7 @@
     "rescuer": {
       "affinity": 6,
       "dynamic": "His Promising Student",
-      "description": "The Prefect remembers a mountain boy who came to his lectures carrying shepherd's remedies, and was impressed by how many of them held up under testing, enough to make him one of the few students whose medical advice the Prefect would entertain. The Prefect has not heard of him since he joined the army."
+      "description": "The Prefect remembers the Rescuer as a mountain boy who came to his lectures carrying shepherd's remedies, and was impressed by how many of them held up under testing, enough to make him one of the few students whose medical advice the Prefect would entertain. The Prefect has not heard of him since he joined the army."
     },
     "occultist": {
       "affinity": 7,
@@ -562,7 +562,7 @@
     "succubus": {
       "affinity": 3,
       "dynamic": "Warned by the Hounds",
-      "description": "The Rescuer has no complaint about the hooded pilgrim that he could put into words, but his hounds will not go near her and he trusts them over his own judgement."
+      "description": "The Rescuer sees only a hooded pilgrim in the Succubus, and has no complaint about her that he could put into words, but his hounds will not go near her and he trusts them over his own judgement."
     }
   },
   "resonant": {
@@ -581,7 +581,7 @@
     "thrall": {
       "affinity": 6,
       "dynamic": "A Headliner",
-      "description": "The Ringmaster will recognise his potential as a headliner. Enormous, obedient, and capable of a frenzy no crowd would ever forget. She will want him in the Butcher's Circus."
+      "description": "The Ringmaster will recognise the Thrall's potential as a headliner. Enormous, obedient, and capable of a frenzy no crowd would ever forget. She will want him in the Butcher's Circus."
     }
   },
   "seraph": {
@@ -622,7 +622,7 @@
     "rampart": {
       "affinity": 2,
       "dynamic": "The Same Thing",
-      "description": "The Ostvengr Kaisergarde and the Slayer corps went down into the Maw together, and most of the survivors came back carrying eldritch parasites. Though the Slayer tried to fight it, the empire sealed them both away, one in a shell and the other in a casket."
+      "description": "The Slayer went down into the Maw alongside the Rampart, and both came back carrying parasites. One reported it and the other did not. The empire sealed them both away all the same."
     }
   },
   "snake_charmer": {
@@ -636,7 +636,7 @@
     "psychiatrist": {
       "affinity": 6,
       "dynamic": "A Colleague's Scent",
-      "description": "The Succubus will recognise him at once: this man serves Paimon, a demonic king of the infernal court. She will offer him insights, and he who usually manipulates others will not realise he is the one being played."
+      "description": "The Succubus will recognise the Therapist at once: this man serves Paimon, a demonic king of the infernal court. She will offer him insights, and he who usually manipulates others will not realise he is the one being played."
     },
     "rescuer": {
       "affinity": 3,
@@ -646,12 +646,12 @@
     "seraph": {
       "affinity": 2,
       "dynamic": "An Old Failure",
-      "description": "One of the Succubus' congregations came apart exactly as it was meant to: rumour, then suspicion, then schism, and the Witch Hunter kept on a short leash. Burning the girl at the centre of it was supposed to end the work. It did not."
+      "description": "One of the Succubus' congregations came apart exactly as it was meant to: rumour, then suspicion, then schism, and the Witch Hunter kept on a short leash. Burning the Seraph, the girl at the centre of it, was supposed to end the work. It did not."
     },
     "voivode": {
       "affinity": 5,
       "dynamic": "The Old Man",
-      "description": "The Succubus has known him for centuries and has never once been impressed. He was a provincial lord who bought immortality and has spent it since telling everyone about it. She likes him anyway, in the way one likes an old dog, and she will accept his protection without thanking him for it."
+      "description": "The Succubus has known the Voivode for centuries and has never once been impressed. He was a provincial lord who bought immortality and has spent it since telling everyone about it. She likes him anyway, in the way one likes an old dog, and she will accept his protection without thanking him for it."
     }
   },
   "tempest": {
@@ -718,7 +718,7 @@
     "greymane": {
       "affinity": 2,
       "dynamic": "Another Stolen Crown",
-      "description": "The Voivode views every western crown as stolen goods, and these squabbling upstart kingdoms as the ruin of the Kingdom's golden age. When he learns the Cursed's story, sealed knowledge opened, the walls breached anyway, and his own court turned him out, he will find it very funny, without noticing the parallels."
+      "description": "To the Voivode, the Cursed is one more 'Loessian' upstart, squabbling over the ruins of the Kingdom's golden age. When he learns the man's story, sealed knowledge opened, the walls breached anyway, and his own court turning him out, he will find it most amusing, without noticing the parallels."
     },
     "heiress": {
       "affinity": 3,
@@ -752,7 +752,7 @@
     "warrior_of_sunlight": {
       "affinity": 8,
       "dynamic": "The Wandering Legend",
-      "description": "The Zenith grew up on a story his order told itself: that somewhere out there a knight still walks the Kingdom praising a sun that was driven out of it generations ago, and has never stopped. It was a comfort, not a claim. He had not expected to meet the man."
+      "description": "The Zenith grew up on a story his order told itself: that somewhere out there a knight still walks the Kingdom praising a sun that was driven out of it generations ago, and has never stopped. It was a comfort, not a claim. He had not expected the Sunlight Warrior to be real."
     }
   }
 }
