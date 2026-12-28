@@ -31,27 +31,27 @@
     "entrenched": {
       "affinity": 7,
       "dynamic": "Obedient Soldier",
-      "description": "Obedience is the core of any military, and failure to follow the Commandant's orders always meant a bullet to the back of the skull. The Entrenched proves Craie's military discipline must be better than he previously thought, as she will strive to do literally anything he asks."
+      "description": "Obedience is the core of any military, and failure to follow the Commandant's orders has always meant a bullet to the back of the skull. The Entrenched proves Craie's military discipline must be better than he previously thought, as she will strive to do literally anything he asks."
     },
     "monitor": {
       "affinity": 3,
       "dynamic": "The Enemy Staff",
-      "description": "The Commandant spent his career fighting Ostvengr's army, and rates its officers highly. He holds nothing personal against this one. He knows the country is gone, and wants to know what a staff officer of theirs is doing this far south, and if he'll obey orders."
+      "description": "The Commandant spent his career fighting Ostvengr's army, and rates its officers highly. He holds nothing personal against the Monitor, but wants to know what a staff officer of theirs is doing this far south, and if he'll obey orders."
     },
     "rampart": {
-      "affinity": 3,
+      "affinity": 5,
       "dynamic": "The Cue to Retreat",
       "description": "The Commandant's forces have fought the Rampart many times on the battlefield: the sight of it was a cue to retreat, and let his colleagues advance elsewhere. He will enjoy fighting alongside this age-old enemy."
     },
     "slayer": {
       "affinity": 4,
       "dynamic": "The Enemy Elite",
-      "description": "The Commandant's forces fought Ostvengr's well-trained Slayer corps for generations on the battlefield. Taking one down was a monumental achievement. This one seems far more monstrous than the rest, and the Commandant is glad to stand alongside one for once."
+      "description": "The Commandant's forces fought Ostvengr's well-trained Slayer corps for generations. Taking one down was a monumental achievement. This Slayer seems far more monstrous than the rest, and the Commandant is glad to stand alongside one for once."
     },
     "snor_rasp": {
       "affinity": 3,
       "dynamic": "A Blemish",
-      "description": "The Martyr's fanatical khlysty sects of Chernozem's far north are illegal, but the state has never had the reach to root them out; too hard to say who is a member, and there was always a war on. The Commandant would prefer them gone."
+      "description": "The Commandant will recognise the Martyr's faith as that of the illegal khlysty sects of Chernozem's far north, a blemish the state never had the reach to root out. He would prefer it gone."
     }
   },
   "comradewitch": {
