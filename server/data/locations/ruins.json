@@ -185,7 +185,7 @@
   {
     "identifier": "ruins__wine_cellar",
     "title": "The Wine Cellar",
-    "description": "Racked barrels line a low cellar in the quiet dark, the newest of them nearly two decades old. A spill runs from the center stack across the flagstones, pooled and dark; it has not dried, and it is not wine.",
+    "description": "Racked barrels line a low cellar in the quiet dark, the newest of them decades old. A spill runs from the center stack across the flagstones, pooled and dark; it has not dried, and it is not wine.",
     "summary": "A cellar of decades-old barrels, a dark spill across its flagstones that is not wine.",
     "parent": "ruins",
     "children": []
