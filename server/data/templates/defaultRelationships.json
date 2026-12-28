@@ -166,7 +166,7 @@
     "thorn": {
       "affinity": 3,
       "dynamic": "The Loser",
-      "description": "The Duchess remembers the celebrated Rose—the one blade at court worth measuring against her own. A grand tournament was to settle it at last, in a final all of society anticipated; instead the Rose fell to an unremarkable blade in an earlier bout, blinded, and the Duchess claimed her championship by walkover. Her pride has never forgiven the debt that can no longer be collected."
+      "description": "The Duchess remembers the Thorn as the Rose, the one blade at court worth measuring against her own. They were to meet in a final, but the Rose was blinded in an earlier bout, and the Duchess won by walkover. She has never forgiven her for it."
     },
     "dragons_duelist": {
       "affinity": 4,
@@ -378,7 +378,7 @@
     "thorn": {
       "affinity": 2,
       "dynamic": "Parlour Steel",
-      "description": "The sister found the celebrated court champion beneath notice—a commoner performer, however decorated. The brother paid closer attention, in his way: he rated her skill honestly and dismissed her discipline entirely, dueling being play-war for spectators while real wars are won with polearms and formations. Her maiming struck them both as an unremarkable end to an unserious pursuit."
+      "description": "The Claimants both knew of the Thorn in her prime. The Sister considered her a common performer, beneath notice, while the Brother appreciated her skill but dismissed her discipline entirely. Real wars are won with polearms and formations."
     }
   },
   "jester": {
@@ -664,18 +664,18 @@
   "thorn": {
     "dragons_duelist": {
       "affinity": 5,
-      "dynamic": "The Hall's Product",
-      "description": "The Thorn knew the swordmaster called the Dragon by reputation, and the academy he taught at."
+      "dynamic": "A Draconic Fledgling",
+      "description": "The Thorn knew the Dragon by reputation. Hearing his Duelist spar, she will recognise a competent fencer, maybe even formidable, though still leagues short of his legend."
     },
     "duchess": {
       "affinity": 4,
       "dynamic": "A Familiar Cadence",
-      "description": "The Thorn once knew the court's finest fencer—her great rival, their match forever anticipated and never fought. Beneath curse-wrought armor, a changed voice, and a monstrous blade no fencer would carry, there would be nothing left for a blind woman to recognize. Though perhaps something in the cadence of the footwork might nag at her, like a name on the tip of the tongue."
+      "description": "The Thorn will not recognise the Duchess as her great rival from court, the one fencer she never got to face. But the sound of her footwork will nag at her."
     },
     "hqclaimants": {
       "affinity": 2,
       "dynamic": "One Voice From the Blur",
-      "description": "A hundred noble voices flattered or sneered from beyond the piste, long since run together. One she does remember: a military man who lectured her, uninvited, that fencing was a game and real wars were won with pikes. She recalls composing several retorts she was never permitted to deliver."
+      "description": "A hundred noble voices flattered or sneered at the Thorn from beyond the piste, long since run together. One she does remember is the Brother of the Claimants, who lectured her, uninvited, that fencing was a game and real wars were won with pikes. She recalls composing several retorts she never got to deliver."
     }
   },
   "thrall": {
