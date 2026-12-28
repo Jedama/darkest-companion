@@ -243,16 +243,6 @@
       "dynamic": "By Choice",
       "description": "The Homunculus will recognise the Watcher's flesh-shaping as the same art that was used on him. When he takes the Watcher's shape, he will feel what the old man was born as, and find it a ridiculously trivial reason to inflict this curse upon oneself. When arguing, he will refer to him as 'she' without a thought."
     },
-    "heiress": {
-      "affinity": 2,
-      "dynamic": "A Warning",
-      "description": "The Homunculus will see the Ancestor's likeness in the Heiress, and distrust her for it. Still, he will try to warn her that the Ancestor may not be dead, knowing first-hand how proficient the man was in flesh-shaping."
-    },
-    "kheir": {
-      "affinity": 2,
-      "dynamic": "A Warning",
-      "description": "The Homunculus will see the Ancestor's likeness in the Heir, and distrust him for it. Still, he will try to warn him that the Ancestor may not be dead, knowing first-hand how proficient the man was in flesh-shaping."
-    },
     "librarian": {
       "affinity": 3,
       "dynamic": "Her Great-Grandmother's Kin",
