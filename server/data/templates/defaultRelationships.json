@@ -232,6 +232,13 @@
       "description": "The Flagellant was the Vestal's torturer in the oubliette, and gave her pain as a sacrament. She fled from it, and he pities her as one who ran from something holy."
     }
   },
+  "fleshgolem": {
+    "librarian": {
+      "affinity": 3,
+      "dynamic": "Her Great-Grandmother's Kin",
+      "description": "The Homunculus remembers the Librarian's great-grandmother, the matron of her house, who was already an insufferable old woman when he lived in the Hamlet. The Librarian has none of her disposition, but the memory will sully his impression of her all the same."
+    }
+  },
   "heiress": {
     "crusader": {
       "affinity": 5,
