@@ -243,6 +243,11 @@
       "dynamic": "By Choice",
       "description": "The Homunculus will recognise the Watcher's flesh-shaping as the same art that was used on him. When he takes the Watcher's shape, he will feel what the old man was born as, and find it a ridiculously trivial reason to inflict this curse upon oneself. When arguing, he will refer to him as 'she' without a thought."
     },
+    "fawn": {
+      "affinity": 7,
+      "dynamic": "A 'Sibling'",
+      "description": "The Homunculus will recognise the Fawn as another of the Ancestor's experiments, and be gentler with her than with anyone. She believes that the Ancestor loved her, and he will not tell her otherwise."
+    },
     "heiress": {
       "affinity": 2,
       "dynamic": "A Warning",
