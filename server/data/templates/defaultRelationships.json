@@ -109,6 +109,11 @@
       "dynamic": "The Long Rot",
       "description": "The Watcher has seen the Flagellant's futures. Few end with him at his summit; in most, he never comes 'unto his maker', instead fighting off Death again and again, until the rot takes him by inches, and he perishes of decay rather than the agony he sought."
     },
+    "fleshgolem": {
+      "affinity": 3,
+      "dynamic": "A Grim Reminder",
+      "description": "The Watcher will recognise his own art in the Homunculus, and find him awful to look at. It will remind him to be more careful with his power."
+    },
     "heiress": {
       "affinity": 3,
       "dynamic": "Played for a Fool",
@@ -233,6 +238,11 @@
     }
   },
   "fleshgolem": {
+    "dragon_watcher": {
+      "affinity": 2,
+      "dynamic": "By Choice",
+      "description": "The Homunculus will recognise the Watcher's flesh-shaping as the same art that was used on him. When he takes the Watcher's shape, he will feel what the old man was born as, and find it a ridiculously trivial reason to inflict this curse upon oneself. When arguing, he will refer to him as 'she' without a thought."
+    },
     "librarian": {
       "affinity": 3,
       "dynamic": "Her Great-Grandmother's Kin",
