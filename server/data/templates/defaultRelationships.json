@@ -407,11 +407,6 @@
       "dynamic": "Genealogical Connection",
       "description": "The Heir is aware through family records that the Musketeer's bloodline and his own share distant ancestry, though the connection is generations removed."
     },
-    "thorn": {
-      "affinity": 5,
-      "dynamic": "Spectator's Memory",
-      "description": "The Heir attended the famed duelist's exhibitions during his courtly years, admiring the spectacle the way bookish young men admire any effortless mastery. He remembers the scandal of her blinding—how quickly the court's delight curdled into gossip—and that she vanished from society afterward. He assumed, like everyone, that her story had ended there."
-    },
     "voivode": {
       "affinity": 3,
       "dynamic": "A Name in the Ledgers",
