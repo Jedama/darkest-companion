@@ -190,7 +190,7 @@
     "commandant": {
       "affinity": 8,
       "dynamic": "Allied Officer",
-      "description": "The Entrenched has been waiting for someone with rank to arrive. Craie and Chernozem fought the same enemy, which as far as she is concerned makes him her commanding officer. She will salute, report, and obey without question or hesitation."
+      "description": "The Entrenched has been waiting for someone with rank to arrive. Craie and Chernozem fought the same enemy, which as far as she is concerned makes the Commandant her commanding officer. She will salute, report, and obey without question or hesitation."
     },
     "comradewitch": {
       "affinity": 7,
@@ -200,22 +200,22 @@
     "dredge": {
       "affinity": 2,
       "dynamic": "No Exceptions",
-      "description": "Ostvengr's dredge corps excavated the tec and built the ingenious machines that served as the foundation of the empire's military dominance. After its fall, Craie and the other neighbours shut the border and refused refugees. The Entrenched sees no reason to be the exception. The war ends when they are all gone."
+      "description": "The Entrenched knows that Craie and its allies turned away every refugee from Ostvengr, and sees no reason to make an exception for the Dredge. The war ends when they are all gone."
     },
     "monitor": {
       "affinity": 1,
       "dynamic": "The War Is Not Over",
-      "description": "Ostvengr took the Entrenched's parents and her home, and its fall was supposed to end the war. But here, the last officer of that empire is cheerfully recruiting for its next army. As far as the Entrenched is concerned their nations are still at war, and enemy officers are to be killed on sight."
+      "description": "Ostvengr took the Entrenched's parents, and now this Monitor is cheerfully recruiting for its next army. The war is clearly not over, and enemy officers are to be killed on sight."
     },
     "rampart": {
       "affinity": 2,
       "dynamic": "The Black Shell",
-      "description": "Every army that faced Ostvengr had a story about the black shell: the Rampart that could not be stopped or killed, that came through a line and left it gone. Born to officers, she was practically raised on those horror stories. She will be frightened, but still try to end it. For her country, and for the greater good."
+      "description": "The Entrenched was raised on horror stories of the Rampart, the black shell that came through a line and left it gone. She will be frightened, but still try to end it. For her country, and for the greater good."
     },
     "slayer": {
       "affinity": 2,
       "dynamic": "The Uniform First",
-      "description": "The Entrenched knows the uniform before she knows anything else about the man wearing it: Ostvengr's Slayer corps, the most disciplined and deadly force on any battlefield. That this one was sealed in a box before she was born does not signify. He is a national enemy, and it is her duty to see him bombarded to death."
+      "description": "The Entrenched knows the Slayer's uniform, and that is enough. That he was sealed in a box before she was born does not signify. He is a national enemy, and it is her duty to see him bombarded to death."
     }
   },
   "exorcist": {
