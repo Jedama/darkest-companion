@@ -3,7 +3,7 @@
     "flagellant": {
       "affinity": 3,
       "dynamic": "His Exorcist",
-      "description": "The Abomination will know the hooded torturer at once, as the man whose lash woke the beast. He does not blame him, and believes he was right to try."
+      "description": "The Abomination will know the Flagellant at once, as the hooded torturer whose lash woke the beast. He does not blame him, and believes he was right to try."
     }
   },
   "anoint": {
@@ -24,34 +24,34 @@
     "mambo": {
       "affinity": 5,
       "dynamic": "A Warning He Ignored",
-      "description": "The Bluesman went to the priestess once, back when he could see. She warned him that a bargain at a crossroads will cost him dearly, but he did it anyway."
+      "description": "The Bluesman went to the Mambo once, back when he could see. She warned him that a bargain at a crossroads would cost him dearly, but he did it anyway."
     }
   },
   "commandant": {
     "entrenched": {
       "affinity": 7,
       "dynamic": "Obedient Soldier",
-      "description": "Obedience is the core of any military, and failure to follow the Commandant's orders always meant a bullet to the back of the skull. The Entrenched proves Craie's military discipline must be better than he previously thought, as she will strive to do literally anything he asks."
+      "description": "Obedience is the core of any military, and failure to follow the Commandant's orders has always meant a bullet to the back of the skull. The Entrenched proves Craie's military discipline must be better than he previously thought, as she will strive to do literally anything he asks."
     },
     "monitor": {
       "affinity": 3,
       "dynamic": "The Enemy Staff",
-      "description": "The Commandant spent his career fighting Ostvengr's army, and rates its officers highly. He holds nothing personal against this one. He knows the country is gone, and wants to know what a staff officer of theirs is doing this far south, and if he'll obey orders."
+      "description": "The Commandant spent his career fighting Ostvengr's army, and rates its officers highly. He holds nothing personal against the Monitor, but wants to know what a staff officer of theirs is doing this far south, and if he'll obey orders."
     },
     "rampart": {
-      "affinity": 3,
+      "affinity": 5,
       "dynamic": "The Cue to Retreat",
       "description": "The Commandant's forces have fought the Rampart many times on the battlefield: the sight of it was a cue to retreat, and let his colleagues advance elsewhere. He will enjoy fighting alongside this age-old enemy."
     },
     "slayer": {
       "affinity": 4,
       "dynamic": "The Enemy Elite",
-      "description": "The Commandant's forces fought Ostvengr's well-trained Slayer corps for generations on the battlefield. Taking one down was a monumental achievement. This one seems far more monstrous than the rest, and the Commandant is glad to stand alongside one for once."
+      "description": "The Commandant's forces fought Ostvengr's well-trained Slayer corps for generations. Taking one down was a monumental achievement. This Slayer seems far more monstrous than the rest, and the Commandant is glad to stand alongside one for once."
     },
     "snor_rasp": {
       "affinity": 3,
       "dynamic": "A Blemish",
-      "description": "The Martyr's fanatical khlysty sects of Chernozem's far north are illegal, but the state has never had the reach to root them out; too hard to say who is a member, and there was always a war on. The Commandant would prefer them gone."
+      "description": "The Commandant will recognise the Martyr's faith as that of the illegal khlysty sects of Chernozem's far north, a blemish the state never had the reach to root out. He would prefer it gone."
     }
   },
   "comradewitch": {
@@ -92,7 +92,7 @@
     "antiquarian": {
       "affinity": 5,
       "dynamic": "A Student He Needs",
-      "description": "The Watcher has seen many of this woman's futures, where she ends up a common robber on a road, obsessed by her greed. Destroying one master has set her on this path, and she will need someone to guide her. He intends to be that person."
+      "description": "The Watcher has seen many of the Antiquarian's futures, where she ends up a common robber on a road, obsessed by her greed. Destroying one master has set her on this path, and she will need someone to guide her. He intends to be that person."
     },
     "crusader": {
       "affinity": 6,
@@ -108,6 +108,11 @@
       "affinity": 3,
       "dynamic": "The Long Rot",
       "description": "The Watcher has seen the Flagellant's futures. Few end with him at his summit; in most, he never comes 'unto his maker', instead fighting off Death again and again, until the rot takes him by inches, and he perishes of decay rather than the agony he sought."
+    },
+    "fleshgolem": {
+      "affinity": 3,
+      "dynamic": "A Grim Reminder",
+      "description": "The Watcher will recognise his own art in the Homunculus, and find him awful to look at. It will remind him to be more careful with his power."
     },
     "heiress": {
       "affinity": 3,
@@ -139,7 +144,7 @@
     "duchess": {
       "affinity": 5,
       "dynamic": "A Famous Name",
-      "description": "The Dragon's Duelist knows the Duchess, the finest blade at court."
+      "description": "The Dragon's Duelist grew up on stories of the Duchess, the finest blade at court until she vanished. She has no idea this is her."
     }
   },
   "duchess": {
@@ -161,7 +166,7 @@
     "thorn": {
       "affinity": 3,
       "dynamic": "The Loser",
-      "description": "The Duchess remembers the celebrated Rose—the one blade at court worth measuring against her own. A grand tournament was to settle it at last, in a final all of society anticipated; instead the Rose fell to an unremarkable blade in an earlier bout, blinded, and the Duchess claimed her championship by walkover. Her pride has never forgiven the debt that can no longer be collected."
+      "description": "The Duchess remembers the Thorn as the Rose, the one blade at court worth measuring against her own. They were to meet in a final, but the Rose was blinded in an earlier bout, and the Duchess won by walkover. She has never forgiven her for it."
     },
     "dragons_duelist": {
       "affinity": 4,
@@ -172,20 +177,20 @@
   "eagle": {
     "aesthete": {
       "affinity": 2,
-      "dynamic": "What He Fights",
-      "description": "The Arbiter walked away from the Coven and its methods, and has spent every day since being sure enough of that. Then a lord arrives keeping bird-folk as household ornaments, groomed and owned. The man is not cruel and does not think himself an enemy, which is worse. The Arbiter will be civil, because saying anything true would mean explaining who he is."
+      "dynamic": "What They Were For",
+      "description": "The Arbiter deserted the bird-folk Coven for what it had become, but the Aesthete, with his servants in livery and chains, is exactly what it was founded to fight. He will be civil, for as long as he can."
     },
     "man_at_arms": {
       "affinity": 8,
       "dynamic": "The Debt",
-      "description": "When the Arbiter's squad was hunted down for deserting, a stranger arrived in the middle of it and fought the Coven off long enough for two of them to get clear. The Arbiter never learned why a human soldier would do that for a bird, and never got the chance to ask. He owes this man his life and intends to say so at the first opportunity."
+      "description": "The Arbiter will recognise the Man-at-Arms as the stranger who saved him from the bird-folk Coven. He never learned why a human would do that for a bird, and means to ask him, and to thank him."
     }
   },
   "entrenched": {
     "commandant": {
       "affinity": 8,
       "dynamic": "Allied Officer",
-      "description": "The Entrenched has been waiting for someone with rank to arrive. Craie and Chernozem fought the same enemy, which as far as she is concerned makes him her commanding officer. She will salute, report, and obey without question or hesitation."
+      "description": "The Entrenched has been waiting for someone with rank to arrive. Craie and Chernozem fought the same enemy, which as far as she is concerned makes the Commandant her commanding officer. She will salute, report, and obey without question or hesitation."
     },
     "comradewitch": {
       "affinity": 7,
@@ -195,22 +200,22 @@
     "dredge": {
       "affinity": 2,
       "dynamic": "No Exceptions",
-      "description": "Ostvengr's dredge corps excavated the tec and built the ingenious machines that served as the foundation of the empire's military dominance. After its fall, Craie and the other neighbours shut the border and refused refugees. The Entrenched sees no reason to be the exception. The war ends when they are all gone."
+      "description": "The Entrenched knows that Craie and its allies turned away every refugee from Ostvengr, and sees no reason to make an exception for the Dredge. The war ends when they are all gone."
     },
     "monitor": {
       "affinity": 1,
       "dynamic": "The War Is Not Over",
-      "description": "Ostvengr took the Entrenched's parents and her home, and its fall was supposed to end the war. But here, the last officer of that empire is cheerfully recruiting for its next army. As far as the Entrenched is concerned their nations are still at war, and enemy officers are to be killed on sight."
+      "description": "Ostvengr took the Entrenched's parents, and now this Monitor is cheerfully recruiting for its next army. The war is clearly not over, and enemy officers are to be killed on sight."
     },
     "rampart": {
       "affinity": 2,
       "dynamic": "The Black Shell",
-      "description": "Every army that faced Ostvengr had a story about the black shell: the Rampart that could not be stopped or killed, that came through a line and left it gone. Born to officers, she was practically raised on those horror stories. She will be frightened, but still try to end it. For her country, and for the greater good."
+      "description": "The Entrenched was raised on horror stories of the Rampart, the black shell that came through a line and left it gone. She will be frightened, but still try to end it. For her country, and for the greater good."
     },
     "slayer": {
       "affinity": 2,
       "dynamic": "The Uniform First",
-      "description": "The Entrenched knows the uniform before she knows anything else about the man wearing it: Ostvengr's Slayer corps, the most disciplined and deadly force on any battlefield. That this one was sealed in a box before she was born does not signify. He is a national enemy, and it is her duty to see him bombarded to death."
+      "description": "The Entrenched knows the Slayer's uniform, and that is enough. That he was sealed in a box before she was born does not signify. He is a national enemy, and it is her duty to see him bombarded to death."
     }
   },
   "exorcist": {
@@ -230,6 +235,33 @@
       "affinity": 4,
       "dynamic": "The One Who Fled",
       "description": "The Flagellant was the Vestal's torturer in the oubliette, and gave her pain as a sacrament. She fled from it, and he pities her as one who ran from something holy."
+    }
+  },
+  "fleshgolem": {
+    "dragon_watcher": {
+      "affinity": 2,
+      "dynamic": "By Choice",
+      "description": "The Homunculus will recognise the Watcher's flesh-shaping as the same art that was used on him. When he takes the Watcher's shape, he will feel what the old man was born as, and find it a ridiculously trivial reason to inflict this curse upon oneself. When arguing, he will refer to him as 'she' without a thought."
+    },
+    "fawn": {
+      "affinity": 7,
+      "dynamic": "A 'Sibling'",
+      "description": "The Homunculus will recognise the Fawn as another of the Ancestor's experiments, and be gentler with her than with anyone. She believes that the Ancestor loved her, and he will not tell her otherwise."
+    },
+    "heiress": {
+      "affinity": 2,
+      "dynamic": "A Warning",
+      "description": "The Homunculus will see the Ancestor's likeness in the Heiress, and distrust her for it. Still, he will try to warn her that the Ancestor may not be dead, knowing first-hand how proficient the man was in flesh-shaping."
+    },
+    "kheir": {
+      "affinity": 2,
+      "dynamic": "A Warning",
+      "description": "The Homunculus will see the Ancestor's likeness in the Heir, and distrust him for it. Still, he will try to warn him that the Ancestor may not be dead, knowing first-hand how proficient the man was in flesh-shaping."
+    },
+    "librarian": {
+      "affinity": 3,
+      "dynamic": "Her Great-Grandmother's Kin",
+      "description": "The Homunculus remembers the Librarian's great-grandmother, the matron of her house, who was already an insufferable old woman when he lived in the Hamlet. The Librarian has none of her disposition, but the memory will sully his impression of her all the same."
     }
   },
   "heiress": {
@@ -346,7 +378,7 @@
     "thorn": {
       "affinity": 2,
       "dynamic": "Parlour Steel",
-      "description": "The sister found the celebrated court champion beneath notice—a commoner performer, however decorated. The brother paid closer attention, in his way: he rated her skill honestly and dismissed her discipline entirely, dueling being play-war for spectators while real wars are won with polearms and formations. Her maiming struck them both as an unremarkable end to an unserious pursuit."
+      "description": "The Claimants both knew of the Thorn in her prime. The Sister considered her a common performer, beneath notice, while the Brother appreciated her skill but dismissed her discipline entirely. Real wars are won with polearms and formations."
     }
   },
   "jester": {
@@ -365,7 +397,7 @@
     "duchess": {
       "affinity": 5,
       "dynamic": "Haunted Infatuation",
-      "description": "As a young man, the Heir was captivated by the Duchess's elegance and fencing prowess at court, back when she was human. Their interactions were brief and unreciprocated, but her image lingered in his mind for years. He worried for her when she, along with the others who attended the Ancestor's final debauch, vanished from society."
+      "description": "As a boy, the Heir was captivated by the Duchess's elegance and fencing prowess at court, back when she was human. Their interactions were brief and unreciprocated, but her image lingered in his mind for years."
     },
     "grave_robber": {
       "affinity": 1,
@@ -407,11 +439,6 @@
       "dynamic": "Genealogical Connection",
       "description": "The Heir is aware through family records that the Musketeer's bloodline and his own share distant ancestry, though the connection is generations removed."
     },
-    "thorn": {
-      "affinity": 5,
-      "dynamic": "Spectator's Memory",
-      "description": "The Heir attended the famed duelist's exhibitions during his courtly years, admiring the spectacle the way bookish young men admire any effortless mastery. He remembers the scandal of her blinding—how quickly the court's delight curdled into gossip—and that she vanished from society afterward. He assumed, like everyone, that her story had ended there."
-    },
     "voivode": {
       "affinity": 3,
       "dynamic": "A Name in the Ledgers",
@@ -422,12 +449,12 @@
     "succubus": {
       "affinity": 5,
       "dynamic": "Two Borrowed Faces",
-      "description": "The Lamia wears a borrowed face herself, and will recognise another glamour on sight. She will not be charmed by it."
+      "description": "The Lamia wears a borrowed face herself, and will recognise the Succubus's glamour on sight. She will not be charmed by it."
     },
     "thrall": {
       "affinity": 4,
       "dynamic": "The Final Match",
-      "description": "The Lamia sat among the spectators at the pit-fighter's last match, and watched the beloved champion crushed to pulp—watched the adoring crowd turn, in a breath, into a mob. She knows better than most how quickly worship curdles, though that day she watched as one of the crowd."
+      "description": "The Lamia sat among the spectators at the Thrall's last match, and watched the beloved champion crushed to pulp, and the adoring crowd turn, in a breath, into a mob. She knows better than most how quickly worship curdles, though that day she watched as one of the crowd."
     }
   },
   "maid": {
@@ -454,6 +481,16 @@
       "affinity": 4,
       "dynamic": "Prospect",
       "description": "The Monitor faced Chernozem's officers across the Black Earth for fifty years and thinks well of them. The commandant here, with no war behind him, is a man without a posting. That makes him useful, and the Monitor means to make the offer early."
+    },
+    "rampart": {
+      "affinity": 7,
+      "dynamic": "His Rook",
+      "description": "The Monitor long wielded the Rampart as his rook, and considers his requisition both a necessity and a given for the rise of New Ostvengr."
+    },
+    "slayer": {
+      "affinity": 5,
+      "dynamic": "Not Yet a Pawn",
+      "description": "The Monitor deployed and supplied the Slayer's corps for decades. This one was never among his pawns, but he senses the loyalty still buried within him. He'll serve."
     }
   },
   "occultist": {
@@ -470,7 +507,7 @@
     "succubus": {
       "affinity": 3,
       "dynamic": "Seen Through",
-      "description": "The Occultist has studied the infernal courts, and will see what is under the pilgrim's robe the first time he looks at her properly. The glamour will not hold against him."
+      "description": "The Occultist has studied the infernal courts, and will see what the Succubus is beneath her pilgrim's robe the first time he looks at her properly. The glamour will not hold against him."
     }
   },
   "omenseeker": {
@@ -489,7 +526,7 @@
     "rescuer": {
       "affinity": 6,
       "dynamic": "His Promising Student",
-      "description": "The Prefect remembers a mountain boy who came to his lectures carrying shepherd's remedies, and was impressed by how many of them held up under testing, enough to make him one of the few students whose medical advice the Prefect would entertain. The Prefect has not heard of him since he joined the army."
+      "description": "The Prefect remembers the Rescuer as a mountain boy who came to his lectures carrying shepherd's remedies, and was impressed by how many of them held up under testing, enough to make him one of the few students whose medical advice the Prefect would entertain. The Prefect has not heard of him since he joined the army."
     },
     "occultist": {
       "affinity": 7,
@@ -525,7 +562,7 @@
     "succubus": {
       "affinity": 3,
       "dynamic": "Warned by the Hounds",
-      "description": "The Rescuer has no complaint about the hooded pilgrim that he could put into words, but his hounds will not go near her and he trusts them over his own judgement."
+      "description": "The Rescuer sees only a hooded pilgrim in the Succubus, and has no complaint about her that he could put into words, but his hounds will not go near her and he trusts them over his own judgement."
     }
   },
   "resonant": {
@@ -544,7 +581,7 @@
     "thrall": {
       "affinity": 6,
       "dynamic": "A Headliner",
-      "description": "The Ringmaster will recognise his potential as a headliner. Enormous, obedient, and capable of a frenzy no crowd would ever forget. She will want him in the Butcher's Circus."
+      "description": "The Ringmaster will recognise the Thrall's potential as a headliner. Enormous, obedient, and capable of a frenzy no crowd would ever forget. She will want him in the Butcher's Circus."
     }
   },
   "seraph": {
@@ -562,18 +599,18 @@
   "sibyl_ms": {
     "crusader": {
       "affinity": 1,
-      "dynamic": "The Annihilators",
-      "description": "The Sibyl worships the Radiance, another beaten branch of the same faith, and a former rival of the Light. Crusades the Crusader marched with were sent to snuff them out for good. Walking in search of other survivors, her hatred for their annihilators will never fade."
+      "dynamic": "One of Them",
+      "description": "The Sibyl will recognise the Crusader's tabard from the day her coven was slaughtered. Her hatred for him will never fade."
     },
     "omenseeker": {
-      "affinity": 1,
-      "dynamic": "The Flame's Work",
-      "description": "The Inquisition of the Flame burns all who do not follow the Light, the Sibyl's people among them. The Sibyl hates them for what they do."
+      "affinity": 2,
+      "dynamic": "Fear of the Rosette",
+      "description": "The Sibyl survived the crusades, but the Inquisition still burns what they missed. From the moment she sees the Omen Seeker's rosette, she will not pray where anyone can hear."
     },
     "seraph": {
-      "affinity": 1,
-      "dynamic": "The Annihilators",
-      "description": "The Sibyl worships the Radiance, another beaten branch of the same faith, and a former rival of the Light. Crusades led by the Seraph were sent to snuff them out for good. Walking in search of other survivors, her hatred for their annihilators will never fade."
+      "affinity": 0,
+      "dynamic": "The Shining One",
+      "description": "The Sibyl watched from hiding as the Seraph slaughtered her coven, down to the children, shining all the while like something holy. She hates no one alive more."
     }
   },
   "slayer": {
@@ -585,7 +622,7 @@
     "rampart": {
       "affinity": 2,
       "dynamic": "The Same Thing",
-      "description": "The Ostvengr Kaisergarde and the Slayer corps went down into the Maw together, and most of the survivors came back carrying eldritch parasites. Though the Slayer tried to fight it, the empire sealed them both away, one in a shell and the other in a casket."
+      "description": "The Slayer went down into the Maw alongside the Rampart, and both came back carrying parasites. One reported it and the other did not. The empire sealed them both away all the same."
     }
   },
   "snake_charmer": {
@@ -599,7 +636,7 @@
     "psychiatrist": {
       "affinity": 6,
       "dynamic": "A Colleague's Scent",
-      "description": "The Succubus will recognise him at once: this man serves Paimon, a demonic king of the infernal court. She will offer him insights, and he who usually manipulates others will not realise he is the one being played."
+      "description": "The Succubus will recognise the Therapist at once: this man serves Paimon, a demonic king of the infernal court. She will offer him insights, and he who usually manipulates others will not realise he is the one being played."
     },
     "rescuer": {
       "affinity": 3,
@@ -609,12 +646,12 @@
     "seraph": {
       "affinity": 2,
       "dynamic": "An Old Failure",
-      "description": "One of the Succubus' congregations came apart exactly as it was meant to: rumour, then suspicion, then schism, and the Witch Hunter kept on a short leash. Burning the girl at the centre of it was supposed to end the work. It did not."
+      "description": "One of the Succubus' congregations came apart exactly as it was meant to: rumour, then suspicion, then schism, and the Witch Hunter kept on a short leash. Burning the Seraph, the girl at the centre of it, was supposed to end the work. It did not."
     },
     "voivode": {
       "affinity": 5,
       "dynamic": "The Old Man",
-      "description": "The Succubus has known him for centuries and has never once been impressed. He was a provincial lord who bought immortality and has spent it since telling everyone about it. She likes him anyway, in the way one likes an old dog, and she will accept his protection without thanking him for it."
+      "description": "The Succubus has known the Voivode for centuries and has never once been impressed. He was a provincial lord who bought immortality and has spent it since telling everyone about it. She likes him anyway, in the way one likes an old dog, and she will accept his protection without thanking him for it."
     }
   },
   "tempest": {
@@ -627,18 +664,18 @@
   "thorn": {
     "dragons_duelist": {
       "affinity": 5,
-      "dynamic": "The Hall's Product",
-      "description": "The Thorn knew the swordmaster called the Dragon by reputation, and the academy he taught at."
+      "dynamic": "A Draconic Fledgling",
+      "description": "The Thorn knew the Dragon by reputation. Hearing his Duelist spar, she will recognise a competent fencer, maybe even formidable, though still leagues short of his legend."
     },
     "duchess": {
       "affinity": 4,
       "dynamic": "A Familiar Cadence",
-      "description": "The Thorn once knew the court's finest fencer—her great rival, their match forever anticipated and never fought. Beneath curse-wrought armor, a changed voice, and a monstrous blade no fencer would carry, there would be nothing left for a blind woman to recognize. Though perhaps something in the cadence of the footwork might nag at her, like a name on the tip of the tongue."
+      "description": "The Thorn will not recognise the Duchess as her great rival from court, the one fencer she never got to face. But the sound of her footwork will nag at her."
     },
     "hqclaimants": {
       "affinity": 2,
       "dynamic": "One Voice From the Blur",
-      "description": "A hundred noble voices flattered or sneered from beyond the piste, long since run together. One she does remember: a military man who lectured her, uninvited, that fencing was a game and real wars were won with pikes. She recalls composing several retorts she was never permitted to deliver."
+      "description": "A hundred noble voices flattered or sneered at the Thorn from beyond the piste, long since run together. One she does remember is the Brother of the Claimants, who lectured her, uninvited, that fencing was a game and real wars were won with pikes. She recalls composing several retorts she never got to deliver."
     }
   },
   "thrall": {
@@ -681,7 +718,7 @@
     "greymane": {
       "affinity": 2,
       "dynamic": "Another Stolen Crown",
-      "description": "The Voivode views every western crown as stolen goods, and these squabbling upstart kingdoms as the ruin of the Kingdom's golden age. When he learns the Cursed's story, sealed knowledge opened, the walls breached anyway, and his own court turned him out, he will find it very funny, without noticing the parallels."
+      "description": "To the Voivode, the Cursed is one more 'Loessian' upstart, squabbling over the ruins of the Kingdom's golden age. When he learns the man's story, sealed knowledge opened, the walls breached anyway, and his own court turning him out, he will find it most amusing, without noticing the parallels."
     },
     "heiress": {
       "affinity": 3,
@@ -715,7 +752,7 @@
     "warrior_of_sunlight": {
       "affinity": 8,
       "dynamic": "The Wandering Legend",
-      "description": "The Zenith grew up on a story his order told itself: that somewhere out there a knight still walks the Kingdom praising a sun that was driven out of it generations ago, and has never stopped. It was a comfort, not a claim. He had not expected to meet the man."
+      "description": "The Zenith grew up on a story his order told itself: that somewhere out there a knight still walks the Kingdom praising a sun that was driven out of it generations ago, and has never stopped. It was a comfort, not a claim. He had not expected the Sunlight Warrior to be real."
     }
   }
 }
