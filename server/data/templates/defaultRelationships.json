@@ -599,6 +599,13 @@
       "description": "The Ringmaster will recognise the Thrall's potential as a headliner. Enormous, obedient, and capable of a frenzy no crowd would ever forget. She will want him in the Butcher's Circus."
     }
   },
+  "salad": {
+    "dredge": {
+      "affinity": 7,
+      "dynamic": "Ostvengr's Altmeisterin",
+      "description": "The Salamander saw the Dredge—the tec artisan, the delver, the legend herself—once. At her own graduation, no less. The guest of honour. She gave an address, and the Salamander wrote down every single word."
+    }
+  },
   "seraph": {
     "crusader": {
       "affinity": 6,
