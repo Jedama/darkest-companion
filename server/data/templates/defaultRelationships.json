@@ -557,6 +557,11 @@
       "dynamic": "A Threat to Mankind",
       "description": "The Rampart will recognise the same breed of parasite in the Innocent the first time she transforms. For the safety of the world, she must be sealed or neutralized."
     },
+    "monitor": {
+      "affinity": 4,
+      "dynamic": "Chain of Command",
+      "description": "The Rampart will recognise the Monitor as an Oberst, one of the officers who sent him to war on High Command's orders."
+    },
     "slayer": {
       "affinity": 2,
       "dynamic": "Two Ways Down",
