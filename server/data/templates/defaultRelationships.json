@@ -654,6 +654,13 @@
       "description": "The Snake Charmer's Master gave a lifetime to studying the thing beneath this house, and was written to as an equal. The same summons went to a young woman who inherited the address along with the furniture and has no training at all. That the summons made her the authority here strikes him as an error."
     }
   },
+  "snor_rasp": {
+    "commandant": {
+      "affinity": 9,
+      "dynamic": "Her Purpose",
+      "description": "The Martyr, once she sees the Commandant in combat, will understand. For all her own thorn whip's virtues, his is what she was made to feed, and she will relish every moment of it."
+    }
+  },
   "succubus": {
     "psychiatrist": {
       "affinity": 6,
