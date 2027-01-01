@@ -28,6 +28,11 @@
     }
   },
   "commandant": {
+    "comradewitch": {
+      "affinity": 6,
+      "dynamic": "One to Watch",
+      "description": "The Commandant had the Gunwitch in his artillery for a short stint, and he would never forget the name of a subordinate, especially not one so driven."
+    },
     "entrenched": {
       "affinity": 7,
       "dynamic": "Obedient Soldier",
@@ -55,6 +60,11 @@
     }
   },
   "comradewitch": {
+    "commandant": {
+      "affinity": 6,
+      "dynamic": "A Fair Superior",
+      "description": "The Gunwitch never got many chances to interact with the Commandant during her time in the military, but she found him a reasonable leader who didn't deserve his reputation for cruelty."
+    },
     "uncrownedS": {
       "affinity": 3,
       "dynamic": "Watched by Birds",
