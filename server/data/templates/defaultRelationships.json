@@ -158,20 +158,10 @@
     }
   },
   "duchess": {
-    "heiress": {
-      "affinity": 2,
-      "dynamic": "Distant Contempt",
-      "description": "To the Duchess, the young Heiress was an unremarkable presence, noteworthy only because of her name and connection to the Ancestor. The Duchess has forgotten her."
-    },
     "hqclaimants": {
       "affinity": 2,
       "dynamic": "Disdain",
       "description": "The Duchess saw the Claimants as scheming has-beens beneath her station, their fading influence barely worth acknowledging amid her greater rivalry with the Countess."
-    },
-    "kheir": {
-      "affinity": 3,
-      "dynamic": "Indifference",
-      "description": "In her brief early encounters with the Heir, the Duchess found his adoration amusing but ultimately inconsequential. She does not remember him."
     },
     "thorn": {
       "affinity": 3,
@@ -281,9 +271,9 @@
       "description": "The heiress maintains a reserved, professional demeanor towards the crusader, her latest recruit."
     },
     "duchess": {
-      "affinity": 3,
-      "dynamic": "Cautious Disdain",
-      "description": "The Heiress remembers the Duchess as aloof and self-absorbed during the few balls they attended together before the woman disappeared from court. Years and a bloodsucker transformation later, the Heiress doesn't recognise her."
+      "affinity": 2,
+      "dynamic": "Lost Infatuation",
+      "description": "As a girl, the Heiress dreamt of the Duchess, the most striking woman at court. What has come out of the Courtyard is a monster, another mistake of her Ancestor's. This thing has ceased to be human."
     },
     "highwayman": {
       "affinity": 4,
@@ -411,8 +401,8 @@
     },
     "duchess": {
       "affinity": 5,
-      "dynamic": "Haunted Infatuation",
-      "description": "As a boy, the Heir was captivated by the Duchess's elegance and fencing prowess at court, back when she was human. Their interactions were brief and unreciprocated, but her image lingered in his mind for years."
+      "dynamic": "Lasting Infatuation",
+      "description": "As a boy, the Heir was captivated by the Duchess, the finest fencer at court. She never noticed him, but ever since she vanished, he has worried for her. Even now, faced with the horror she has become, he still does."
     },
     "grave_robber": {
       "affinity": 1,
