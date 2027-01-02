@@ -312,8 +312,8 @@
     },
     "voivode": {
       "affinity": 2,
-      "dynamic": "An Uninvited Guest",
-      "description": "A foreign lord will arrive claiming the Ancestor as a personal friend. He will offer assistance the Heiress did not ask for and speaks fondly of the old chapel that now lies in ruins near the Dower House."
+      "dynamic": "A 'Friend' of the Family",
+      "description": "The Heiress will have a bad feeling about the Voivode from the moment he arrives. When he starts reminiscing fondly about the Ancestor, of all people, her mind is made up."
     }
   },
   "highwayman": {
@@ -447,7 +447,7 @@
     "voivode": {
       "affinity": 3,
       "dynamic": "A Name in the Ledgers",
-      "description": "The Heir keeps the Estate's old records, and the Voivode's name appears in them—a guest of the house, entertained more than once. It also appears in ledgers far older than that, in the same hand and with the same title. He has assumed a family of foreign lords sharing a name, and will have to revise that assumption."
+      "description": "The Heir knows the Voivode's name from the Estate's old records, where it turns up as a guest of the house, generations apart. He always took them for a line of foreign lords, passing the name from father to son. Now that the man himself is here, the Heir will have to revise that assumption."
     }
   },
   "lamia": {
