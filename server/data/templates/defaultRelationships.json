@@ -529,7 +529,7 @@
     "jester": {
       "affinity": 1,
       "dynamic": "The Sound From That Night",
-      "description": "As a girl the Omen Seeker watched a travelling violinist play a tune and, in ecstasy, butcher his audience, and the tune has haunted her ever since. That Violinist later taught it to the Jester in a graveyard. She knows none of this, only that there is a shape in the Jester's playing that terrifies her."
+      "description": "The Omen Seeker knows that the Jester's songs are nothing like the tune she heard as a girl. Not the same key, not the same tempo, not even the same instrument. Yet there is something in them that won't let her stop trembling."
     },
     "sibyl_ms": {
       "affinity": 2,
@@ -595,6 +595,11 @@
       "affinity": 4,
       "dynamic": "An Endearing Anomaly",
       "description": "The Resonant alone sees that the Entrenched does not fit in here. Her lines are thinner, her eyes are the wrong shape. The style she is drawn in is not quite 'accurate'. She will ponder why she is here. Perhaps even the creator has biases?"
+    },
+    "dragon_watcher": {
+      "affinity": 5,
+      "dynamic": "Already Written",
+      "description": "The Resonant has seen the Watcher work harder than anyone to steer the future toward an end that was already canon."
     },
     "fleshgolem": {
       "affinity": 4,
