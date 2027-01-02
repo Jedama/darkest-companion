@@ -348,6 +348,11 @@
       "affinity": 3,
       "dynamic": "Beneath Notice",
       "description": "To the Hollow Knight, the Jester was a pauper his liege kept at court for amusement, as much a musician as a fool to be laughed at, though he has been telling some of the Jester's stories as his own."
+    },
+    "steel_driver": {
+      "affinity": 5,
+      "dynamic": "Only a Matter of Time",
+      "description": "The Hollow Knight was sent to find a missing railway crew, and found the remains of it in the Steel Driver. He has watched him fight the husks from afar, but has not approached. The crystal will take him like it took the rest, and then he will have to be put down."
     }
   },
   "hood": {
@@ -659,6 +664,13 @@
       "affinity": 9,
       "dynamic": "Her Purpose",
       "description": "The Martyr, once she sees the Commandant in combat, will understand. For all her own thorn whip's virtues, his is what she was made to feed, and she will relish every moment of it."
+    }
+  },
+  "steel_driver": {
+    "hollow_knight": {
+      "affinity": 5,
+      "dynamic": "Only a Matter of Time",
+      "description": "The Steel Driver has seen the Hollow Knight out at the Farmstead, some knight or other, fighting the husks. Hard worker. But there's crystal all through him, and sooner or later, somebody will have to put him down."
     }
   },
   "succubus": {
