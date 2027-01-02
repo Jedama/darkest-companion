@@ -430,9 +430,9 @@
       "description": "The last time the Heir met the Claimants, he was in petticoats and ribbons. He hopes, against all reason, that they have forgotten."
     },
     "innoc": {
-      "affinity": 3,
-      "dynamic": "Distant Kin",
-      "description": "The Heir knows the family registers, and knows a distant cadet branch holds a riverside house in the north. He will recognise the name of their youngest daughter, who hasn't been seen since her debutante ball ended in a massacre of the attending children."
+      "affinity": 2,
+      "dynamic": "Resurfaced Nightmare",
+      "description": "As a child, the Heir had recurring nightmares about the massacre at the Stillbourne debutante ball, and dreaded his own. When he hears the Innocent's name, he will shriek."
     },
     "leper": {
       "affinity": 4,
