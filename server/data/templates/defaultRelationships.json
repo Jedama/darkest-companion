@@ -405,9 +405,9 @@
       "description": "As a boy, the Heir was captivated by the Duchess, the finest fencer at court. She never noticed him, but ever since she vanished, he has worried for her. Even now, faced with the horror she has become, he still does."
     },
     "grave_robber": {
-      "affinity": 1,
-      "dynamic": "An Appalling Tale",
-      "description": "The Heir knows the Grave Robber's husband from the ledgers of local nobility, and remembers his death as a sad one: a man in his prime, taken by sudden illness, leaving a young widow and a ruined estate. Her brazen flaunting of her mariticide will appal him."
+      "affinity": 3,
+      "dynamic": "My Condolences",
+      "description": "The Heir knew of the Grave Robber's husband, and views his death as a sad one: a man in his prime, taken by sudden illness, leaving a young widow and a ruined estate. She'll happily correct that."
     },
     "greymane": {
       "affinity": 4,
