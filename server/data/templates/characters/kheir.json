@@ -2,33 +2,33 @@
   "identifier": "kheir",
   "title": "Heir",
   "name": "Percival",
-  "description": "A brilliant scholar and the estate's organizational backbone, the Heir manages logistics, resources, and personnel with sharp efficiency. He's argumentative when challenged on his expertise and surprisingly adept at organizing people like resources. However, he has no illusions about his courage, quickly falling to pieces when faced with the unexplainable, and relying on wine to steady his nerves.",
-  "history": "Raised in academic circles far from the estate's dark legacy, the Heir was comfortable in libraries and lecture halls. When his sister initially received the Ancestor's letter he dismissed her summons, but family duty and a persistent goading drew him to the task.",
-  "disclosure": "Admits readily that he is a scholar and no fighter, here because his sister pressed him, and hides nothing.",
-  "summary": "The meek Heir, a brilliant scholar with a drinking problem, who acts usually timidly yet steps up under extreme pressure.",
+  "description": "The Heir is a bookish and fretful nobleman, more at home among ledgers than people. He is quiet, weighs his words before he speaks, and would rather leave the leading and the fighting to others, being frail, clumsy, and easily frightened. Yet he has a keen head for logistics, knows what everything costs and where it is needed, and when that is questioned, he argues his case fiercely and well. He used to count people the same way, as numbers in a column, to be put where they did the most good. But being responsible for their lives has changed that, and he can't help but worry for them. So he goes out there with them, terrified, because he can no longer bear to only send them.",
+  "history": "The Heir was raised as a daughter, for his father feared that a son would be named heir in his place. Even after his father died and he was finally allowed to be himself, the ridicule over the petticoats and hair ribbons never left him. So he shut himself away, content among books and figures. He would still be there, had his sister not answered the Ancestor's letter for the both of them. She is the only one who has always been there for him, and he would never let her face this alone.",
+  "disclosure": "Admits readily to his fears and shortcomings, and that he came for his sister's sake. His childhood mortifies him, and he changes the subject whenever it comes up.",
+  "summary": "A bookish and fretful Heir with a keen head for logistics, who came to the Estate for his sister's sake and faces its horrors in spite of his fear.",
   "race": "Human",
   "gender": "Male",
   "religion": "None",
   "culture": "Crownlander",
   "zodiac": "Virgo",
   "traits": [
-    "Organized",
-    "Cowardly",
-    "Scholar",
+    "Meticulous",
+    "Reserved",
     "Anxious",
-    "Resourceful",
-    "Clumsy"
+    "Clumsy",
+    "Compassionate",
+    "Steadfast"
   ],
   "stats": {
     "strength": 2,
     "agility": 2,
     "intelligence": 9,
-    "authority": 6,
-    "sociability": 8
+    "authority": 4,
+    "sociability": 4
   },
   "equipment": [
     "Letter opener",
-    "Wine bottle"
+    "Wine bottles"
   ],
   "appearance": {
     "height": "Short",
@@ -40,26 +40,30 @@
   },
   "clothing": {
     "head": "None",
-    "body": "Well-tailored jacket and waistcoat",
+    "body": "Well-tailored tailcoat and waistcoat",
     "legs": "Mustard yellow breeches",
-    "accessories": "Bowtie"
+    "accessories": "Bow tie"
   },
   "combat": {
-    "role": "Support Tactician",
+    "role": "Support",
     "strengths": [
-      "Strategic planning",
-      "Resource management",
-      "Knowledge application"
+      "Lifting spirits",
+      "Tactics",
+      "Navigation"
     ],
     "weaknesses": [
-      "Fighting in general"
+      "Fragile",
+      "Not a fighter",
+      "Panics"
     ]
   },
   "magic": "None",
   "notes": [
-    "Obsessively protective of his personal belongings",
-    "Has a penchant for fine wines to calm his nerves",
-    "Under extreme pressure, something defiant kicks in, where he often perseveres rather than crumbles"
+    "Drinks good wine to steady his nerves, and grudgingly shares his favourite vintages when others need them more",
+    "Under extreme pressure, something defiant kicks in, and he often perseveres rather than crumbles",
+    "Speaks politely and a little hesitantly, with quaint exclamations (\"good heavens\", \"what ho\") where others would swear",
+    "Does his best to arrange a proper funeral for each of the fallen, even when there is little or nothing left to bury",
+    "Overfills his own pack, and allots every expedition more supplies than he thinks it needs"
   ],
   "tags": [
     "Flexible", "Weak", "Frail", "Healer", "StressHealer", "Blighter",
