@@ -35,7 +35,7 @@
   {
     "identifier": "dower_house__wine_cellar",
     "title": "Wine Cellar",
-    "description": "Rows of wine racks line the stone walls, their bottles older than the detritus that now clutters the cellar. The collection has been recently reorganized, older vintages properly positioned and fresh notes penciled beside certain labels. The estate's crest--the Iron Crown above a tower, depicted on a shield clutched in the talons of a raven--looms on the back wall, concealing a passage to the Town Hall's archive.",
+    "description": "Rows of wine racks line the stone walls, their bottles older than the detritus that now clutters the cellar. The collection has been recently reorganized, older vintages properly positioned and fresh notes penciled beside certain labels. The estate's crest—the Iron Crown above a tower, depicted on a shield clutched in the talons of a raven—looms on the back wall, concealing a passage to the Town Hall's archive.",
     "summary": "A cellar in the Dower House storing ancient wine bottles and estate detritus, with a secret passage to the Town Hall.",
     "parent": "dower_house",
     "children": []

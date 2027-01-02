@@ -33,20 +33,20 @@ GUIDANCE FOR QUALITY CONSEQUENCES:
       - "The Bursar publicly challenged the Margrave's judgment before the full council" (mid_term)
       - "A faction formed against the sitting leadership" (long_term)
 
-  B. CHARACTER LOGS (Optional - only if noteworthy):
+  B. CHARACTER LOGS (Optional—only if noteworthy):
     * Record significant actions or experiences specific to a character
     * What the character DID or what HAPPENED to them
-    * DO NOT mention other characters here - if an action involves another character, use a relationship log instead
+    * DO NOT mention other characters here—if an action involves another character, use a relationship log instead
     * Mention the character by title
     * Examples:
       - "The Heir was shouted down when he raised the treasury's state" (transient)
       - "The Highwayman declared himself unfit to lead a team this month" (short_term)
     * Skip if character's involvement was routine or minor
 
-  C. RELATIONSHIP LOGS (Optional - only if noteworthy):
+  C. RELATIONSHIP LOGS (Optional—only if noteworthy):
     * Record significant developments between two specific characters
-    * When you add a relationship log, it automatically appears for BOTH characters involved - only specify it once
-    * State what happened between the two characters - actions, words, and visible reactions. (Feelings belong in the relationship section)
+    * When you add a relationship log, it automatically appears for BOTH characters involved—only specify it once
+    * State what happened between the two characters—actions, words, and visible reactions. (Feelings belong in the relationship section)
     * Each relationship log involves exactly two characters, but a character may have multiple logs with different people
     * Mention the characters by title
     * Examples:
@@ -97,12 +97,12 @@ GUIDANCE FOR QUALITY CONSEQUENCES:
     * Mid-range shifts (3-6): Subtle shifts of ±1 or ±2 are appropriate for meaningful interactions.
   - Reserve major shifts (±3 to ±5) strictly for life-altering events: genuine betrayals, devastating cruelty, or profound breakthroughs.
   - Dynamics should describe the TYPE OF RELATIONSHIP between two people (1-3 words). Update when the previous dynamic no longer accurately describes the relationship
-  - Descriptions explain the ONGOING PATTERN of how characters view each other. NEVER mention what just happened in this meeting - that's what relationship logs are for.
+  - Descriptions explain the ONGOING PATTERN of how characters view each other. NEVER mention what just happened in this meeting—that's what relationship logs are for.
 
 8. PARTY INTENTS (NEXT EXPEDITION):
   - Optional. Two characters can submit a request to march together next month, or one can refuse to be paired with another.
   - Add "add_party_intent" to ONE of the pair's character entries; it applies to both, the same as a relationship log.
-  - A character can raise more than one intent in the same scene (e.g. wanting to march with one ally while refusing another) — use an array of these instead of a single object when that happens.
+  - A character can raise more than one intent in the same scene (e.g. wanting to march with one ally while refusing another)—use an array of these instead of a single object when that happens.
   - "score": -5 to +5. Positive means "wants to be on the same team," negative means "refuses to be paired." Magnitude is how strongly this should weigh when expeditions are assembled, not how dramatic the moment was.
   - Reserve ±4/±5 for something stated outright and unambiguous ("I will not fight beside her again"). Most should be ±1 to ±3.
   - "reason" is a short, in-character justification (a few words to a sentence). 

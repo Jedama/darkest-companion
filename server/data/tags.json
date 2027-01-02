@@ -73,7 +73,7 @@
     { "tag": "Immoral",         "description": "This character is primarily self-serving and is willing to harm others, break laws, or act unethically to achieve their personal goals." },
     { "tag": "Abrasive",        "description": "Rude, contemptuous, or condescending toward the people around them." },
     { "tag": "Machine",         "description": "Is a machine in whole or in part, or fights in or alongside one." },
-    { "tag": "Unaging",         "description": "Time does not touch them — by curse, pact, machinery, or divine service. They can still be killed." },
+    { "tag": "Unaging",         "description": "Time does not touch them—by curse, pact, machinery, or divine service. They can still be killed." },
     { "tag": "Penitent",        "description": "Driven by atonement for something they did, and working it off." },
     { "tag": "Exile",           "description": "Driven from, or unable to return to, the home or people that were theirs." },
     { "tag": "Lowborn",         "description": "Born to poverty, servitude, or common labour." },

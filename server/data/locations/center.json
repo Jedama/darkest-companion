@@ -40,7 +40,7 @@
   {
     "identifier": "constabulary",
     "title": "Constabulary",
-    "description": "A sturdy two-story building of fitted stone anchoring the square's northern edge. Here, the late Captain made both his fateful stands - first refusing the Ancestor's bribes to suppress the townspeople's protests, and years later organizing the hamlet's final defense against the horrors that followed. Though the building bears scars from both the Brigade's retribution and supernatural assaults, it stands as a testament to principles that proved stronger than gold.",
+    "description": "A sturdy two-story building of fitted stone anchoring the square's northern edge. Here, the late Captain made both his fateful stands—first refusing the Ancestor's bribes to suppress the townspeople's protests, and years later organizing the hamlet's final defense against the horrors that followed. Though the building bears scars from both the Brigade's retribution and supernatural assaults, it stands as a testament to principles that proved stronger than gold.",
     "summary": "A sturdy stone building at the square's edge, scarred by past conflicts, serving as the former center of town defense.",
     "parent": "center_district",
     "children": [
@@ -60,7 +60,7 @@
   {
     "identifier": "constabulary__main",
     "title": "Public Office",
-    "description": "A broad chamber dominated by layers of yellowed notices - old public gathering permits visible beneath hastily sketched defense plans. The duty desk bears deep scars, some from violence, others from desperate fortification efforts. Twin staircases bracket the room: a narrow stone spiral descending to the cells, and broader wooden steps rising to the quarters above, their railings worn smooth by countless hands.",
+    "description": "A broad chamber dominated by layers of yellowed notices—old public gathering permits visible beneath hastily sketched defense plans. The duty desk bears deep scars, some from violence, others from desperate fortification efforts. Twin staircases bracket the room: a narrow stone spiral descending to the cells, and broader wooden steps rising to the quarters above, their railings worn smooth by countless hands.",
     "summary": "A broad chamber in the constabulary, filled with old notices and a scarred duty desk, with staircases leading to cells and quarters.",
     "parent": "constabulary",
     "children": []

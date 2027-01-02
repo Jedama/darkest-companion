@@ -29,7 +29,7 @@ fleshgolem: Go on.. I will handle it.
 grave_robber: A proper lady does not volunteer herself for slaughter!
 greymane: I will see you soon, Liam.
 harlot: Well, I've had some great rolls in the hay!
-heiress: I’m the one who answered the letter. I’ll answer to this.
+heiress: I'm the one who answered the letter. I'll answer to this.
 hellion: Send me to hell then! AAAKYLORAAAHHH!
 highwayman: No way out. hmph. Let's do this.
 hollow_knight: My love. I'm coming home.
@@ -58,7 +58,7 @@ prefect: Years upon years chasing those drops of cosmic truth...and yet now I ye
 psychiatrist: Father, I have done enough. I hope my sins are forgiven.
 rampart: At last, my duty ends. / FINALLY, I RETURN HOME.
 rescuer: Even a doctor cannot escape death!
-resonant: The true god is not this facsimile - it is you, player. I knew all along.
+resonant: The true god is not this facsimile—it is you, player. I knew all along.
 ringmaster: The Butcher can never die. My successor will only raise the stakes.
 salad: I am but a puppet, and here is the puppeteer...
 seraph: You may destroy my body, but the Light will never let me die!

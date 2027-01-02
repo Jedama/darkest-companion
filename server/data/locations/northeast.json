@@ -33,7 +33,7 @@
   {
     "identifier": "shore_path__covert_jetty",
     "title": "Covert Jetty",
-    "description": "A sheltered dock extending from a narrow stair cut into the cliff face, designed for discrete deliveries to the manor above. The Ancestor's ingenious pulley system still spans the height of the cliff - chains and hooks dangling like forgotten gallows against the rock face. The greedy crew that made his final delivery disappeared beneath these unnaturally dark waters, their anchor dragging them to unknown depths.",
+    "description": "A sheltered dock extending from a narrow stair cut into the cliff face, designed for discrete deliveries to the manor above. The Ancestor's ingenious pulley system still spans the height of the cliff—chains and hooks dangling like forgotten gallows against the rock face. The greedy crew that made his final delivery disappeared beneath these unnaturally dark waters, their anchor dragging them to unknown depths.",
     "summary": "A sheltered dock with a pulley system, designed for discrete deliveries to the manor from the sea.",
     "parent": "shore_path",
     "children": []
@@ -118,7 +118,7 @@
   {
     "identifier": "ravens_row__cryptographer",
     "title": "Cryptographer's Residence",
-    "description": "A peculiar narrow house whose previous owner's paranoia proved surprisingly practical. Multiple locks secure every door, hidden compartments riddle the walls, and curious mechanical features suggest secrets yet undiscovered. Despite its oddities - or perhaps because of them - the house remains surprisingly well-preserved.",
+    "description": "A peculiar narrow house whose previous owner's paranoia proved surprisingly practical. Multiple locks secure every door, hidden compartments riddle the walls, and curious mechanical features suggest secrets yet undiscovered. Despite its oddities—or perhaps because of them—the house remains surprisingly well-preserved.",
     "summary": "A peculiar narrow house with multiple locks and hidden compartments, suggesting undiscovered secrets.",
     "parent": "ravens_row",
     "capacity": 2,
@@ -127,7 +127,7 @@
   {
     "identifier": "ravens_row__professor",
     "title": "Professor's Villa",
-    "description": "The last grand house before the ruins begin. Its northern wing lies collapsed where the horrors first struck, but the surviving rooms retain their dignified character - wood-paneled studies and book-lined walls speaking to quieter days. The original occupant, like many of the district's prestigious inhabitants, now rests beneath a wooden cross on the abbey's northern slope.",
+    "description": "The last grand house before the ruins begin. Its northern wing lies collapsed where the horrors first struck, but the surviving rooms retain their dignified character—wood-paneled studies and book-lined walls speaking to quieter days. The original occupant, like many of the district's prestigious inhabitants, now rests beneath a wooden cross on the abbey's northern slope.",
     "summary": "A grand house on Raven's Row, with dignified wood-paneled studies and book-lined walls, a symbol of scholarly life.",
     "parent": "ravens_row",
     "capacity": 2,

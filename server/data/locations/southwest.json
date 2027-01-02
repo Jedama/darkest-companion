@@ -2,7 +2,7 @@
   {
     "identifier": "southwest_district",
     "title": "South-western District",
-    "description": "A tangle of narrow streets and leaning buildings where travelers first enter the hamlet. The Old Road meets civilized streets near the stagecoach's clearing, while various establishments - from respectable inn to questionable tavern - cater to those seeking rest or distraction. The district grew organically around the original waypoint, its architecture reflecting generations of hasty additions and repairs.",
+    "description": "A tangle of narrow streets and leaning buildings where travelers first enter the hamlet. The Old Road meets civilized streets near the stagecoach's clearing, while various establishments—from respectable inn to questionable tavern—cater to those seeking rest or distraction. The district grew organically around the original waypoint, its architecture reflecting generations of hasty additions and repairs.",
     "summary": "A tangle of narrow streets where travelers enter the hamlet, offering various establishments for rest and distraction near the Old Road.",
     "parent": "hamlet",
     "children": [
@@ -54,7 +54,7 @@
   {
     "identifier": "carpenter",
     "title": "Carpenter's Store",
-    "description": "The scent of fresh sawdust and pitch mingles with older, mustier notes from the timber stacked against rain-stained walls. Unfinished chairs and tables crowd the workshop floor, their joints awaiting pegs that the carpenter tests with suspicious care - too many local trees have begun growing wrong. A curtained alcove holds his other works, their box-like shapes needed more frequently since the invasion.",
+    "description": "The scent of fresh sawdust and pitch mingles with older, mustier notes from the timber stacked against rain-stained walls. Unfinished chairs and tables crowd the workshop floor, their joints awaiting pegs that the carpenter tests with suspicious care—too many local trees have begun growing wrong. A curtained alcove holds his other works, their box-like shapes needed more frequently since the invasion.",
     "summary": "A workshop filled with the scent of sawdust, where the carpenter crafts and tests wooden furniture and other works.",
     "parent": "southwest_district",
     "children": []
@@ -73,7 +73,7 @@
   {
     "identifier": "alley",
     "title": "Alley",
-    "description": "A narrow passage between tavern and brothel where shadows seem to linger past sunrise. Local storytellers claim it earned the name \"Gaunts' Walk\" when an entire family - made skeletal by poverty - died here during a harsh winter. Whether their ghosts still pace these cobbles matters little to those who stumble through after dark, finding more immediate dangers in its depths.",
+    "description": "A narrow passage between tavern and brothel where shadows seem to linger past sunrise. Local storytellers claim it earned the name \"Gaunts' Walk\" when an entire family—made skeletal by poverty—died here during a harsh winter. Whether their ghosts still pace these cobbles matters little to those who stumble through after dark, finding more immediate dangers in its depths.",
     "summary": "A narrow passage between the tavern and brothel, known for its lingering shadows and past tragedies.",
     "parent": "southwest_district",
     "children": []
@@ -328,7 +328,7 @@
   {
     "identifier": "brothel__barons_chamber",
     "title": "Baron's Chamber",
-    "description": "The most basic room bears its grand name like a cruel joke. A narrow bed with bent iron frame occupies most of the space, while a splintered stool serves as both chair and washstand. Dark stains mark the threadbare sheets - some perhaps from the Madam's barbed wire when she changed the bedding, though most have darker origins.",
+    "description": "The most basic room bears its grand name like a cruel joke. A narrow bed with bent iron frame occupies most of the space, while a splintered stool serves as both chair and washstand. Dark stains mark the threadbare sheets—some perhaps from the Madam's barbed wire when she changed the bedding, though most have darker origins.",
     "summary": "The most basic room in the brothel, with a narrow iron-framed bed and splintered stool, for the most humble guests.",
     "parent": "brothel",
     "children": []
@@ -361,7 +361,7 @@
   {
     "identifier": "tavern",
     "title": "Tavern",
-    "description": "A timber-framed establishment whose weathered sign still bears the faded name \"The Keening Well.\" The ground floor's tall windows cast long shadows across drink-stained tables, while a modest stage occupies one corner beneath a narrow balcony. The bar stretches along the back wall and curves into the gambling section, its brass fittings dulled by years of polishing, while creaking stairs lead to both the upper rooms and the cellar below.",
+    "description": "A timber-framed establishment whose weathered sign still bears the faded name 'The Keening Well.' The ground floor's tall windows cast long shadows across drink-stained tables, while a modest stage occupies one corner beneath a narrow balcony. The bar stretches along the back wall and curves into the gambling section, its brass fittings dulled by years of polishing, while creaking stairs lead to both the upper rooms and the cellar below.",
     "summary": "A timber-framed establishment with a stage, bar, and gambling section, offering drinks and entertainment for patrons.",
     "parent": "southwest_district",
     "children": [

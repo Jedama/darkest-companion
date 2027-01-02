@@ -2,7 +2,7 @@
   {
     "identifier": "north_district",
     "title": "Northern District",
-    "description": "Dominated by the Abbey's spires and its tolling bells, this district houses both the living and the dead. The graveyard climbs the southern-and recently also the northern-hillside, while the abbey stands watchful above.",
+    "description": "Dominated by the Abbey's spires and its tolling bells, this district houses both the living and the dead. The graveyard climbs the southern—and recently also the northern—hillside, while the abbey stands watchful above.",
     "summary": "A district dominated by the Abbey and its graveyard, housing both the living and the dead.",
     "parent": "hamlet",
     "children": [
@@ -59,7 +59,7 @@
   {
     "identifier": "graveyard__ossuary",
     "title": "Ossuary",
-    "description": "Deep beneath the graveyard lies this catacomb, its winding passages lined with centuries of carefully arranged bones. Once a masterwork of geometric patterns formed from skulls and femurs, now many niches stand empty, their contents stolen. Heavy chains and multiple locks secure the entrance - installed after the tragedy of Effie, the late cemetery keeper's daughter.",
+    "description": "Deep beneath the graveyard lies this catacomb, its winding passages lined with centuries of carefully arranged bones. Once a masterwork of geometric patterns formed from skulls and femurs, now many niches stand empty, their contents stolen. Heavy chains and multiple locks secure the entrance—installed after the tragedy of Effie, the late cemetery keeper's daughter.",
     "summary": "A deep catacomb beneath the graveyard, lined with centuries of carefully arranged bones.",
     "parent": "graveyard",
     "children": []
@@ -67,7 +67,7 @@
   {
     "identifier": "graveyard__charnel_house",
     "title": "Charnel House",
-    "description": "A practical stone building where the dead are prepared for burial. The workspace remains meticulously organized - tools arranged by size, records filed by date - though rust-colored stains mark the walls and tables in great splashes. A heavy trapdoor opens to reveal storage cellars that descend far deeper than the building's modest size would suggest.",
+    "description": "A practical stone building where the dead are prepared for burial. The workspace remains meticulously organized—tools arranged by size, records filed by date—though rust-colored stains mark the walls and tables in great splashes. A heavy trapdoor opens to reveal storage cellars that descend far deeper than the building's modest size would suggest.",
     "summary": "A practical stone building in the graveyard used for preparing the dead for burial, with an organized workspace and deep cellars.",
     "parent": "graveyard",
     "children": []
@@ -93,7 +93,7 @@
   {
     "identifier": "abbey__transept",
     "title": "Transept",
-    "description": "The abbey's main hall stretches beneath vaulted ceilings, its pews arranged before a darkened altar. Tall windows cast long shadows across worn flagstones, while hundreds of votive candles - kept perpetually lit by the Abbot's own hand - provide what light they can.",
+    "description": "The abbey's main hall stretches beneath vaulted ceilings, its pews arranged before a darkened altar. Tall windows cast long shadows across worn flagstones, while hundreds of votive candles—kept perpetually lit by the Abbot's own hand—provide what light they can.",
     "summary": "The abbey's main hall with vaulted ceilings, pews, a darkened altar, and constantly lit votive candles.",
     "parent": "abbey",
     "children": [
@@ -112,7 +112,7 @@
   {
     "identifier": "abbey__vestry",
     "title": "Vestry",
-    "description": "A long, narrow room behind the transept where religious vestments and sacred items are stored. Meticulous organization betrays the Abbot's careful hand - each censer, chalice, and robe has its place. The air carries traces of incense and beeswax from the countless candles prepared here.",
+    "description": "A long, narrow room behind the transept where religious vestments and sacred items are stored. Meticulous organization betrays the Abbot's careful hand—each censer, chalice, and robe has its place. The air carries traces of incense and beeswax from the countless candles prepared here.",
     "summary": "A meticulously organized room behind the abbey's transept, used for storing religious vestments and sacred items.",
     "parent": "abbey",
     "children": []
@@ -147,7 +147,7 @@
   {
     "identifier": "abbey__private_cells",
     "title": "Private Cells",
-    "description": "Four small chambers occupy the upper floor's western corner, each separated by thick stone walls for solitude. The rooms are austere and identical - space enough for a bed and prayer desk, with narrow windows admitting thin shafts of light. The bell tower's shadows sweep across these windows with each passing hour.",
+    "description": "Four small chambers occupy the upper floor's western corner, each separated by thick stone walls for solitude. The rooms are austere and identical—space enough for a bed and prayer desk, with narrow windows admitting thin shafts of light. The bell tower's shadows sweep across these windows with each passing hour.",
     "summary": "Austere, identical small chambers within the abbey's upper floor, designed for solitude, prayer, and rest.",
     "parent": "abbey",
     "capacity": 4,
@@ -172,7 +172,7 @@
   {
     "identifier": "abbey__penance_chamber",
     "title": "Penance Chamber",
-    "description": "Deep beneath the abbey lies this chamber of personal mortification. Without candlelight, the darkness here is absolute - a void broken only by the occasional glint of metal from the implements of flagellation hanging from the walls. Wooden kneelers show the wear of countless hours of prayer, their surfaces polished smooth by penitent knees.",
+    "description": "Deep beneath the abbey lies this chamber of personal mortification. Without candlelight, the darkness here is absolute—a void broken only by the occasional glint of metal from the implements of flagellation hanging from the walls. Wooden kneelers show the wear of countless hours of prayer, their surfaces polished smooth by penitent knees.",
     "summary": "A dark, subterranean chamber beneath the abbey, used for personal mortification and prayer.",
     "parent": "abbey",
     "children": []
@@ -229,7 +229,7 @@
   {
     "identifier": "pilgrims_shelter__wayfarers_room",
     "title": "Wayfarer's Room",
-    "description": "The largest of the shelter's chambers, traditionally offered to those who've journeyed furthest. The northeast window provides a stark reminder of the pilgrim's path - the rocky shoreline trail visible far below, where dark waters meet the estate's craggy edge. A sturdy bed and simple writing desk offer welcome rest for weary travelers.",
+    "description": "The largest of the shelter's chambers, traditionally offered to those who've journeyed furthest. The northeast window provides a stark reminder of the pilgrim's path—the rocky shoreline trail visible far below, where dark waters meet the estate's craggy edge. A sturdy bed and simple writing desk offer welcome rest for weary travelers.",
     "summary": "The largest chamber in the Pilgrim's Shelter, offering rest to travelers with a sturdy bed and writing desk, and views of the shoreline.",
     "parent": "pilgrims_shelter",
     "capacity": 2,

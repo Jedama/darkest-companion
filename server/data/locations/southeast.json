@@ -101,7 +101,7 @@
   {
     "identifier": "apothecary",
     "title": "Apothecary",
-    "description": "A narrow three-story building of dark timber and clouded windows, its faded sign bearing traces of painted herbs - though closer inspection reveals specimens unlike any natural flora. The ground floor shop stands frozen in time since the Apothecary perished in the invasion, the neat precision of its shelves a stark contrast to the wild growths that still mark his sister's experiments.",
+    "description": "A narrow three-story building of dark timber and clouded windows, its faded sign bearing traces of painted herbs—though closer inspection reveals specimens unlike any natural flora. The ground floor shop stands frozen in time since the Apothecary perished in the invasion, the neat precision of its shelves a stark contrast to the wild growths that still mark his sister's experiments.",
     "summary": "A narrow three-story building serving as a shop for remedies and unusual flora, with a history of unusual botanical experiments.",
     "parent": "southeast_district",
     "children": [
@@ -131,7 +131,7 @@
   {
     "identifier": "apothecary__third_floor",
     "title": "Apothecary Children's Rooms",
-    "description": "Two small bedrooms tucked beneath the eaves tell the story of siblings who chose drastically different paths. The Apothecary's room stands as a monument to restraint, while his sister's chamber remains a testament to ambition unbound - fungi specimens still flourish in forgotten corners, and beneath peeling wallpaper, unsettling formulae speak to her gradual obsession with the Weald's corrupted flora.",
+    "description": "Two small bedrooms tucked beneath the eaves tell the story of siblings who chose drastically different paths. The Apothecary's room stands as a monument to restraint, while his sister's chamber remains a testament to ambition unbound—fungi specimens still flourish in forgotten corners, and beneath peeling wallpaper, unsettling formulae speak to her gradual obsession with the Weald's corrupted flora.",
     "summary": "Two small bedrooms beneath the apothecary eaves, reflecting contrasting sibling paths, one with strange fungi specimens.",
     "parent": "apothecary",
     "capacity": 2,

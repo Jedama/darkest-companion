@@ -17,7 +17,7 @@
     "falconer": {
       "affinity": 3,
       "dynamic": "Recognition and Suspicion",
-      "description": "The Arsonist has hunted the Talon Brigands for years and knows their marks — the leathers, the trained birds, the way they work a road. He will place the Falconer early and be certain of it."
+      "description": "The Arsonist has hunted the Talon Brigands for years and knows their marks—the leathers, the trained birds, the way they work a road. He will place the Falconer early and be certain of it."
     }
   },
   "bluesman_bet": {
@@ -80,7 +80,7 @@
     "highwayman": {
       "affinity": 6,
       "dynamic": "Wary Recognition",
-      "description": "The Crusader recognizes something familiar in the Highwayman's bearing - another man haunted by his past. He wonders if they might find common ground, though trust must be earned."
+      "description": "The Crusader recognizes something familiar in the Highwayman's bearing—another man haunted by his past. He wonders if they might find common ground, though trust must be earned."
     },
     "kheir": {
       "affinity": 4,
