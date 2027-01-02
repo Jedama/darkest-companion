@@ -300,11 +300,6 @@
       "dynamic": "Diluted Inheritance",
       "description": "The Heiress left everything behind for the Ancestor's letter, but apparently the appeal also went out to this Snake Charmer's order, some street performers from a desert she can't even place on a map. Her claim was supposed to be a matter of blood."
     },
-    "thorn": {
-      "affinity": 4,
-      "dynamic": "No Impression",
-      "description": "Swordplay as entertainment never interested the Heiress, and celebrated champions belonged to her father's social world, not hers. If she ever shared a room with the famous duelist, no memory of it survives."
-    },
     "thrall": {
       "affinity": 4,
       "dynamic": "Unwitting Ownership",
@@ -409,11 +404,6 @@
       "dynamic": "My Condolences",
       "description": "The Heir knew of the Grave Robber's husband, and views his death as a sad one: a man in his prime, taken by sudden illness, leaving a young widow and a ruined estate. She'll happily correct that."
     },
-    "greymane": {
-      "affinity": 4,
-      "dynamic": "Secondhand Accounts",
-      "description": "The Heir has read what little reaches the Kingdom about a small country that closed its borders a generation ago: a siege it should not have survived, and a king who answered it with a curse that took his own people too. None of the accounts are firsthand, and he assumed the king died with the kingdom."
-    },
     "heiress": {
       "affinity": 8,
       "dynamic": "Familial",
@@ -433,16 +423,6 @@
       "affinity": 2,
       "dynamic": "Resurfaced Nightmare",
       "description": "As a child, the Heir had recurring nightmares about the massacre at the Stillbourne debutante ball, and dreaded his own. When he hears the Innocent's name, he will shriek."
-    },
-    "leper": {
-      "affinity": 4,
-      "dynamic": "Academic Curiosity",
-      "description": "The Heir read of the Leper and the kingdom he once ruled, though the accounts of his abdication were frustratingly vague. He wonders what truly happened."
-    },
-    "musketeer": {
-      "affinity": 4,
-      "dynamic": "Genealogical Connection",
-      "description": "The Heir is aware through family records that the Musketeer's bloodline and his own share distant ancestry, though the connection is generations removed."
     },
     "voivode": {
       "affinity": 3,
